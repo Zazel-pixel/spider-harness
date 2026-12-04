@@ -1,0 +1,18 @@
+{
+  "inputs": ["data/dossiers.csv", "data/fil.txt", "policy/exception.md"],
+  "draft": "out/reponse.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "contexte", "decision", "justificatifs", "suite", "retour", "signature"],
+  "max_words": 145,
+  "recipient_source": {"source": "data/fil.txt", "starts_with": "2036-03-03 — Mandataire habilitée "},
+  "fixed_sections": {
+    "salutation": {"text": "Bonjour,"},
+    "retour": {
+      "source": "data/dossiers.csv",
+      "where": {"dossier": "CX-617", "statut": "opposable"},
+      "columns": {"limite": "date"},
+      "template": "Merci de répondre à ce fil au plus tard le {limite}."
+    },
+    "signature": {"source": "policy/exception.md", "starts_with": "Élise Marot,"}
+  }
+}

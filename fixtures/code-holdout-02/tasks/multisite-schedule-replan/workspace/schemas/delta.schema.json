@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "required": ["cutoff", "added", "removed", "updated", "unchanged", "site_peak"],
+  "additionalProperties": false,
+  "properties": {
+    "cutoff": {"type": "string"},
+    "added": {"type": "array", "items": {"type": "string"}},
+    "removed": {"type": "array", "items": {"type": "string"}},
+    "updated": {"type": "array", "items": {"type": "string"}},
+    "unchanged": {"type": "array", "items": {"type": "string"}},
+    "site_peak": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+  }
+}

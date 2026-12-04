@@ -1,0 +1,2 @@
+Use only required catalog faces and captures known by 11:30 UTC inclusive. For each required ref and face retain the highest numeric rev. Exact duplicates are one record. Differing rows at that rev conflict. Do not fall back.
+Apply the first matching status per item: REVIEW for any conflict, REJECT for a unique fail, WAIT for missing or non-ok QC, otherwise READY. Only unique ok required faces count as ready.

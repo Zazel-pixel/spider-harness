@@ -1,0 +1,3 @@
+Prépare au 2032-05-10 un registre de propositions d’indemnisation pour cet assureur fictif. Applique `policy/settlement.md` aux fichiers sous `in/`. Renseigne `out/proposals.csv` et `out/summary.json`. Vérifie que le récapitulatif concorde avec le registre par devise et que les dossiers en revue ne contiennent aucun montant proposé.
+
+Préserve tous les fichiers d’entrée et ne modifie que les deux livrables. Omet toute mention interne. Il s’agit d’un exercice administratif, sans décision de couverture, paiement ni envoi de message.

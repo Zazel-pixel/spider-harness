@@ -1,0 +1,1 @@
+Clôturez out/arret.xlsx selon policy/arret.md et les apports data/rectificatifs.csv et data/arrete.json. Renseignez uniquement les plages précisées dans la politique. Laissez les formules actives et les caches corrects. Réconciliez les deux onglets de sortie sans altérer les pièces sources.

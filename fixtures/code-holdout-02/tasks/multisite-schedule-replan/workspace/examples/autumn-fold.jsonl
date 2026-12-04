@@ -1,0 +1,2 @@
+{"job":"LIFT-1","revision":1,"known_at":"2028-10-28T15:00:00Z","status":"booked","site":"PAR","local_start":"2028-10-29T02:25","fold":0,"duration_minutes":45,"crew":3}
+{"job":"LIFT-2","revision":1,"known_at":"2028-10-28T15:00:00Z","status":"booked","site":"PAR","local_start":"2028-10-29T02:25","fold":1,"duration_minutes":45,"crew":3}

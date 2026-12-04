@@ -1,0 +1,79 @@
+{
+  "inputs": [
+    "in/claims.csv",
+    "in/terms.csv",
+    "in/adjustments.csv"
+  ],
+  "policies": [
+    "policy/settlement.md"
+  ],
+  "csv": "out/evaluations.csv",
+  "json": "out/bilan.json",
+  "payout": {
+    "items": "in/claims.csv",
+    "terms": "in/terms.csv",
+    "changes": "in/adjustments.csv",
+    "cutoff": "2034-06-20",
+    "item_fields": {
+      "id": "claim",
+      "category": "plan",
+      "currency": "currency",
+      "effective": "incident_on"
+    },
+    "term_fields": {
+      "category": "plan",
+      "currency": "currency",
+      "effective": "effective_on",
+      "known": "known_on",
+      "revision": "version",
+      "deductible": "deductible_cents",
+      "share": "share_bps",
+      "cap": "cap_cents"
+    },
+    "change_fields": {
+      "id": "claim",
+      "key": "adjustment",
+      "known": "known_on",
+      "revision": "revision",
+      "state": "state",
+      "value": "delta_cents"
+    },
+    "included_state": "BOOKED",
+    "share_denominator": 10000,
+    "statuses": {
+      "calculated": "EVALUATED",
+      "review": "HOLD"
+    },
+    "reasons": {
+      "calculated": "CALCULATED",
+      "missing_term": "NO_COVER",
+      "term_conflict": "COVER_TIE",
+      "change_conflict": "DELTA_TIE"
+    },
+    "columns": {
+      "dossier": "id",
+      "devise": "currency",
+      "decision": "status",
+      "motif": "reason",
+      "version": "revision",
+      "brut": "amount",
+      "franchise": "deductible",
+      "part_bp": "share",
+      "plafond": "cap",
+      "indemnite": "result"
+    },
+    "summary": {
+      "cutoff": "date_arrete",
+      "calculated": "calcules",
+      "review": "a_revoir",
+      "review_ids": "dossiers_revue",
+      "groups": "ventilation"
+    },
+    "group_fields": {
+      "calculated": "calcules",
+      "review": "a_revoir",
+      "amount": "brut_centimes",
+      "result": "indemnite_centimes"
+    }
+  }
+}

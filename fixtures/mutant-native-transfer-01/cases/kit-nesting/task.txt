@@ -1,0 +1,1 @@
+Repair kit.expand_kit and its quantity validation to implement contract.md. Keep its signature and return shape. Edit only kit.py and quantities.py. Use the independent check to check the revision.

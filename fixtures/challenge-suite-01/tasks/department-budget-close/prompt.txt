@@ -1,0 +1,3 @@
+Clôture le budget de juillet dans deliverables/budget.xlsx à partir du Journal, des Enveloppes, de data/revisions.csv et de data/parametres.json. Applique intégralement policy/cloture.md.
+
+Renseigne uniquement Cloture!C2:G13 et Synthese!B2:C6, B9:B11. Conserve les cinq onglets et tous les autres contenus, notamment le contrôle existant dans Guide. Les charges, avoirs et compteurs sont des entiers en centimes ou en nombre de dossiers selon la colonne. Laisse les calculs demandés sous forme de formules Excel avec résultats mis en cache. Préserve les sources et ne laisse aucun fichier temporaire.

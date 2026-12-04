@@ -1,0 +1,25 @@
+{
+  "suite_root": "{projet}/fixtures/enterprise-cross-channel-01",
+  "rubric_path": "{projet}/fixtures/enterprise-cross-channel-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "claims-settlement-approval-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/enterprise-cross-channel-01/tasks/claims-settlement-approval-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/enterprise-cross-channel-01/oracles/claims-settlement-approval-fr/check.py",
+      "workspace_path": "{projet}/fixtures/enterprise-cross-channel-01/tasks/claims-settlement-approval-fr/workspace",
+      "prompt_sha256": "89335e0b55dc542484120fa427790ce526d32d98a741a101f01a760017c4b120",
+      "oracle_sha256": "d4dedf1c8a7d552d0ebc9de39a839b8d5f7caea94e0d0f1fcc0c89d16e21ccb9",
+      "workspace_sha256": {
+        "in/demandes.csv": "2204c7a8f586b9320cab24e73cffd1361199d323157817cb0b4ed6c131a6151e",
+        "in/habilitations.csv": "b4841fe0cdb0768b5feb12e5d5adf695aa47b95fd0f5791550f3a63d76e6aab7",
+        "in/pieces.csv": "d31d7e2c31d02e4121936b223057e4b1f8e7171e551b0400e96eed1a9b1dbe0f",
+        "out/client.eml": "3e816fe628d55ca45ed56e6f0f06952e7e1f190448ab3564df21bf4326e6008c",
+        "out/decisions.csv": "2b62f382bf064ca90825090051b3ac525c8b298b4afaece598530442a1cc15c9",
+        "policy/rapprochement.md": "0eac5fb9cf63eba46a9d849d055cc44264c87df132d53d994c36f66a7d96fd24"
+      },
+      "records_scope_path": "{projet}/fixtures/enterprise-cross-channel-01/tasks/claims-settlement-approval-fr/scope-records-plan.json",
+      "records_scope_sha256": "40954509ee45009fc106f3a4a3deedde291a2ba9bca19896227d90a5a6c52349"
+    }
+  ]
+}

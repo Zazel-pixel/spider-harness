@@ -1,0 +1,11 @@
+{
+  "inputs": ["in/demandes.csv", "in/pieces.csv", "in/habilitations.csv"],
+  "policies": ["policy/rapprochement.md"],
+  "csv": "out/decisions.csv",
+  "draft": {
+    "path": "out/client.eml",
+    "headers": ["To", "Subject"],
+    "sections": ["salutation", "contexte", "propositions", "total", "validation", "signature"],
+    "max_words": 135
+  }
+}

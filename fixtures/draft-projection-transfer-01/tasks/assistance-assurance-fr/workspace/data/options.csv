@@ -1,0 +1,5 @@
+dossier,etat,date,debut,fin,intervention,lieu,montant
+AC-408,retire,2034-02-13,15:30,16:30,Contrôle de la bâche,Entrée avant,"147,90"
+AC-418,actif,2034-02-14,07:30,08:15,Inspection de toiture,Hangar du Clos,"254,10"
+AC-408,actif,2034-02-14,08:15,09:00,Pose d’une bâche provisoire,"Atelier Brume, accès latéral","186,40"
+AC-408-ARCHIVE,actif,2034-02-15,11:00,12:30,Contrôle de façade,Ancienne halle,"310,20"

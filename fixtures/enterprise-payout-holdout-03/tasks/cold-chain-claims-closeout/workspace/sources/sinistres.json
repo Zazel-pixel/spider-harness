@@ -1,0 +1,10 @@
+[
+{"ref":"F-107","garantie":"B","monnaie":"GBP","incident":"2036-11-17"},
+{"ref":"F-101","garantie":"A","monnaie":"EUR","incident":"2036-11-16"},
+{"ref":"F-105","garantie":"C","monnaie":"EUR","incident":"2036-11-04"},
+{"ref":"F-102","garantie":"A","monnaie":"EUR","incident":"2036-11-14"},
+{"ref":"F-104","garantie":"B","monnaie":"GBP","incident":"2036-11-17"},
+{"ref":"f-107","garantie":"B","monnaie":"CHF","incident":"2036-11-17"},
+{"ref":"F-106","garantie":"B","monnaie":"EUR","incident":"2036-11-10"},
+{"ref":"F-103","garantie":"A","monnaie":"EUR","incident":"2036-11-16"}
+]

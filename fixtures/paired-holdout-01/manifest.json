@@ -1,0 +1,37 @@
+{
+  "suite_root": "{projet}/fixtures/paired-holdout-01",
+  "rubric_path": "{projet}/fixtures/paired-holdout-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "maintenance-reschedule-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/paired-holdout-01/tasks/maintenance-reschedule-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/paired-holdout-01/oracles/maintenance-reschedule-fr/check.py",
+      "workspace_path": "{projet}/fixtures/paired-holdout-01/tasks/maintenance-reschedule-fr/workspace",
+      "workspace_sha256": {
+        "data/creneaux.csv": "414d9a8b5a9a2150ea925148c17c4ded8c8811947093eb888616752b1d4ba343",
+        "data/fil.txt": "48da25c6b04b8df91dc880665297bc2ab24685290e8e0ea17f15a9b3e312489d",
+        "deliverables/client.txt": "853c85f52118278c8cc29e1e15c4ece3217b18f71797eaaf7e36765a079f0313",
+        "policy/client.md": "8bc46f83865c63c065b7a26a66e7b3c09e53a16972639c9c0aaf8a390277ec13"
+      },
+      "prompt_sha256": "511f191592a7012de7e6d68460b1ad0d4003e13d9a59fd5198ff50e6d194aac2",
+      "oracle_sha256": "24768045258b6e90c6a534bfab64f2a8b9c4a4f071fb0feae1f107c9ea424341"
+    },
+    {
+      "slug": "warehouse-dispatch-ledger",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/paired-holdout-01/tasks/warehouse-dispatch-ledger/prompt.txt",
+      "oracle_path": "{projet}/fixtures/paired-holdout-01/oracles/warehouse-dispatch-ledger/check.py",
+      "workspace_path": "{projet}/fixtures/paired-holdout-01/tasks/warehouse-dispatch-ledger/workspace",
+      "workspace_sha256": {
+        "data/caps.json": "8933fa7d80d46e853daa41e607587528fc8f49a3e9b697b7466ed206024a3110",
+        "data/stock.csv": "7e7ef23b48de6367ec02c6645e03409aa72c51e0dbda857eeda13203f7dbc13a",
+        "deliverables/dispatch.csv": "1ef3562cbbb09d898a9ab6e2aaeed469c52df32ff02b78894e57fabeb84f6083",
+        "deliverables/summary.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "policy/dispatch.md": "9dceb4ac69a4e3c61237495fae490b110ca3cb34dc268c6cdb44ba7c4cb193d0"
+      },
+      "prompt_sha256": "c86fefa67c694b2be5508802a3b4ddf787eb375d11007052e02bc4fa08b84d05",
+      "oracle_sha256": "2df6e7ea8d17bcc94d368fcf28cfc6acea8eb68bb47b4e3aef1af00207682639"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "workbook": "deliverables/budget.xlsx",
+  "sheets": ["Journal", "Enveloppes"],
+  "header_rows": {"Journal": 1, "Enveloppes": 1},
+  "inputs": ["data/revisions.csv", "data/parametres.json"],
+  "policies": ["policy/cloture.md"],
+  "targets": [
+    {"sheet": "Cloture", "range": "C2:G13"},
+    {"sheet": "Synthese", "range": "B2:C6"},
+    {"sheet": "Synthese", "range": "B9:B11"}
+  ],
+  "reconciliation": {
+    "sources": [
+      {
+        "table": "deliverables/budget.xlsx::Journal",
+        "columns": {"reference": "A", "revision": "B", "captured": "C", "month": "D", "service": "E", "account": "F", "status": "G", "amount": "H"}
+      },
+      {
+        "table": "data/revisions.csv",
+        "columns": {"reference": "reference", "revision": "revision", "captured": "saisi_le", "month": "mois", "service": "service", "account": "compte", "status": "etat", "amount": "centimes"}
+      }
+    ],
+    "parameters": {
+      "table": "data/parametres.json",
+      "columns": {"month": "mois", "cutoff": "arrete_inclus", "charge_status": "etat_charge", "credit_status": "etat_avoir"}
+    },
+    "envelopes": {
+      "table": "deliverables/budget.xlsx::Enveloppes",
+      "columns": {"service": "A", "account": "B", "cap": "D"}
+    },
+    "detail": {"sheet": "Cloture", "start": "C2"},
+    "summary": {"sheet": "Synthese", "start": "B2", "diagnostics": "B9"},
+    "labels": {"over": "DEPASSE", "ok": "OK"}
+  }
+}

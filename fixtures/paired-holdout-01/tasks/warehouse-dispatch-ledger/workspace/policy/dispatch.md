@@ -1,0 +1,2 @@
+Use only records known at or before 11:00 UTC. Keep the highest numeric rev per batch before filtering by status. Collapse exact duplicates. Exclude and report conflicting records at the greatest known rev.
+Keep winners in ready status. Allocate band U first, then S, then batch ID ascending within each band. Decrease each zone's capacity by granted. A grant is the lesser of qty and remaining capacity. Keep zero grants.

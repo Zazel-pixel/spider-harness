@@ -1,0 +1,7 @@
+{
+  "inputs": ["data/catalog.json", "data/captures.csv"],
+  "policies": ["policy/digitization.md"],
+  "csv": "deliverables/triage.csv",
+  "json": "deliverables/summary.json",
+  "prefix_columns": {}
+}

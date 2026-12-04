@@ -1,0 +1,1 @@
+merchant_id,currency,capture_cents,refund_cents,fee_cents,book_net_cents,posted_net_cents,variance_cents,status

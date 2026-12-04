@@ -1,0 +1,37 @@
+{
+  "inputs": ["data/requests.csv", "data/envelopes.json"],
+  "policies": ["policy/closing.md"],
+  "csv": "out/register.csv",
+  "json": "out/summary.json",
+  "allocation": {
+    "records": "data/requests.csv",
+    "capacities": "data/envelopes.json",
+    "cutoff": "2033-06-30",
+    "fields": {
+      "id": "request_id",
+      "revision": "revision",
+      "known": "known_on",
+      "group": "envelope",
+      "quantity": "requested_cents",
+      "priority": "priority",
+      "status": "status",
+      "capacity_group": "envelope",
+      "capacity": "limit_cents"
+    },
+    "eligible_status": "approved",
+    "priorities": ["urgent", "normal", "deferred"],
+    "columns": {
+      "request_id": "id",
+      "envelope": "group",
+      "requested_cents": "quantity",
+      "granted_cents": "granted",
+      "uncovered_cents": "shortfall"
+    },
+    "summary": {
+      "cutoff": "as_of",
+      "total_granted": "allocated_cents",
+      "conflicts": "conflicts",
+      "groups": "envelopes"
+    }
+  }
+}

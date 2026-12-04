@@ -1,0 +1,12 @@
+{
+  "inputs": ["dossier/fil.txt", "dossier/revisions.csv", "dossier/regles.md"],
+  "draft": "out/reponse.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "releve", "situation", "etapes", "signature"],
+  "max_words": 135,
+  "recipient_source": {"source": "dossier/fil.txt", "starts_with": "2035-04-04 à 14:50 — Contact habilité actif : "},
+  "fixed_sections": {
+    "salutation": {"text": "Bonjour,"},
+    "signature": {"text": "Équipe litiges fournisseurs"}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "suite_root": "{projet}/fixtures/mail-renewal-holdout-01",
+  "rubric_path": "{projet}/fixtures/mail-renewal-holdout-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "service-renewal-option-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/mail-renewal-holdout-01/tasks/service-renewal-option-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/mail-renewal-holdout-01/oracles/service-renewal-option-fr/check.py",
+      "workspace_path": "{projet}/fixtures/mail-renewal-holdout-01/tasks/service-renewal-option-fr/workspace",
+      "workspace_sha256": {
+        "data/fil.txt": "fd2dc3c0bd56e2c95c35c1e6ba863b7d185a30380c69b657f301863831888d0c",
+        "data/propositions.csv": "07cf721289613f2ada01dc94c1e41916e47037de620feedcdd7f7da4fe7b7af2",
+        "out/client.txt": "59380a556049e7270cbc2fb35399636a1e909708a3ae878db53804a6474ef118",
+        "policy/renouvellement.md": "04984459964d580fa4a7bc7b4c6231d51155b5ccc5fd0f6e9a55930a8402b700"
+      },
+      "prompt_sha256": "09132938fe8739c16cba4bee8515333866224bf2602f8efeae58a8c0659a2395",
+      "oracle_sha256": "50e3e9cc934d44d26847c55837a1bd8152bddbad920e5f3cc48bcbafe4ac0961"
+    }
+  ]
+}

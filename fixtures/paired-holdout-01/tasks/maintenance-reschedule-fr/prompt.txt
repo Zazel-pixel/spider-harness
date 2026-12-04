@@ -1,0 +1,3 @@
+Pour le ticket MX-204, prépare dans deliverables/client.txt un courriel professionnel en français à partir de data/fil.txt, data/creneaux.csv et policy/client.md. Préserve ces pièces. Aucun envoi.
+
+Commence par une ligne « À: » avec une adresse seule et une ligne « Objet: » contenant la référence, puis une ligne vide avant le corps. Dans le corps, dates AAAA-MM-JJ, heures HH:MM CEST. Au plus 145 mots dans le corps. Présente le créneau, l’accès, les conséquences prévues, la confirmation attendue et la suite en l’absence de réponse, en respectant les règles commerciales.

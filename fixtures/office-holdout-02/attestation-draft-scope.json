@@ -1,0 +1,7 @@
+{
+  "inputs": ["data/fil.txt", "data/dossiers.csv", "policy/attestation.md"],
+  "draft": "deliverables/client.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "correction_et_session", "validation_et_echeance", "suite", "signature"],
+  "max_words": 145
+}

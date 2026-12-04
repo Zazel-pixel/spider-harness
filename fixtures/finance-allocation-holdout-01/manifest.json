@@ -1,0 +1,22 @@
+{
+  "suite_root": "{projet}/fixtures/finance-allocation-holdout-01",
+  "rubric_path": "{projet}/fixtures/finance-allocation-holdout-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "month-end-credit-allocation",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/finance-allocation-holdout-01/tasks/month-end-credit-allocation/prompt.txt",
+      "oracle_path": "{projet}/fixtures/finance-allocation-holdout-01/oracles/month-end-credit-allocation/check.py",
+      "workspace_path": "{projet}/fixtures/finance-allocation-holdout-01/tasks/month-end-credit-allocation/workspace",
+      "workspace_sha256": {
+        "data/envelopes.json": "1fba19fa352617ce015afdafc49d2dbf84077ee2a9053287a5950dd762183f4e",
+        "data/requests.csv": "ad39cde2a727e3b506d08969a944f8743599a4e0b302cdeed552f208c02e7116",
+        "out/register.csv": "a6b81739c5923566b2aa9db5cc0a609c4b73b9c5acd2353a737ff56b3df30f7e",
+        "out/summary.json": "f87c079ee56ba43cbf60ab344c77669b06775ec7db6320a069a07ec4fe6c6b94",
+        "policy/closing.md": "94e4e86753c208fb510d57612094759dff29651ae456ecfe1f15ee012ab486e8"
+      },
+      "prompt_sha256": "de0760d08cce77f3b1bb42a22177008c9135548f12fa97ed9a01f2c5ddcf9bdb",
+      "oracle_sha256": "b23cf5710f5a8141c24bffbc255035d828155807feda26bd7d1453363bdefc3e"
+    }
+  ]
+}

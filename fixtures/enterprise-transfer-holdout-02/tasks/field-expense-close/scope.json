@@ -1,0 +1,92 @@
+{
+  "workbook": "out/arret.xlsx",
+  "sheets": [
+    "Mouvements",
+    "Caps"
+  ],
+  "header_rows": {
+    "Mouvements": 1,
+    "Caps": 1
+  },
+  "inputs": [
+    "data/rectificatifs.csv",
+    "data/arrete.json"
+  ],
+  "policies": [
+    "policy/arret.md"
+  ],
+  "targets": [
+    {
+      "sheet": "Soldes",
+      "range": "C2:G7"
+    },
+    {
+      "sheet": "Pointage",
+      "range": "B2:C5"
+    },
+    {
+      "sheet": "Pointage",
+      "range": "B8:B10"
+    }
+  ],
+  "reconciliation": {
+    "sources": [
+      {
+        "table": "out/arret.xlsx::Mouvements",
+        "columns": {
+          "reference": "A",
+          "revision": "B",
+          "captured": "C",
+          "month": "D",
+          "service": "E",
+          "account": "F",
+          "status": "G",
+          "amount": "H"
+        }
+      },
+      {
+        "table": "data/rectificatifs.csv",
+        "columns": {
+          "reference": "reference",
+          "revision": "revision",
+          "captured": "saisi_le",
+          "month": "mois",
+          "service": "service",
+          "account": "compte",
+          "status": "etat",
+          "amount": "centimes"
+        }
+      }
+    ],
+    "parameters": {
+      "table": "data/arrete.json",
+      "columns": {
+        "month": "mois",
+        "cutoff": "arrete_inclus",
+        "charge_status": "etat_charge",
+        "credit_status": "etat_avoir"
+      }
+    },
+    "envelopes": {
+      "table": "out/arret.xlsx::Caps",
+      "columns": {
+        "service": "A",
+        "account": "B",
+        "cap": "D"
+      }
+    },
+    "detail": {
+      "sheet": "Soldes",
+      "start": "C2"
+    },
+    "summary": {
+      "sheet": "Pointage",
+      "start": "B2",
+      "diagnostics": "B8"
+    },
+    "labels": {
+      "over": "ALERTE",
+      "ok": "DANS"
+    }
+  }
+}

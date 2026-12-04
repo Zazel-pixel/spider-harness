@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "field-schedule"
+version = "0.5.0"
+requires-python = ">=3.11"
+description = "Offline maintenance crew plan reconciliation"
+
+[project.scripts]
+field-schedule = "field_schedule.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["field_schedule*"]

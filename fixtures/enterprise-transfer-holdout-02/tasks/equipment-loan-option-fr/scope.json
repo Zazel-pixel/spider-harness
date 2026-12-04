@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    "data/fil.txt",
+    "data/creneaux.csv",
+    "policy/prets.md"
+  ],
+  "draft": "out/reservation.txt",
+  "headers": [
+    "À",
+    "Objet"
+  ],
+  "sections": [
+    "salutation",
+    "option",
+    "validation",
+    "expiration",
+    "signature"
+  ],
+  "max_words": 120,
+  "fixed_sections": {
+    "expiration": {
+      "source": "policy/prets.md",
+      "starts_with": "Sans retour du formulaire signé"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+[
+  {"ref":"A4","collection":"letters","faces":["R","V"]},
+  {"ref":"A1","collection":"maps","faces":["R","V"]},
+  {"ref":"A5","collection":"maps","faces":["R"]},
+  {"ref":"A3","collection":"letters","faces":["R","V"]},
+  {"ref":"A2","collection":"maps","faces":["R","V"]}
+]

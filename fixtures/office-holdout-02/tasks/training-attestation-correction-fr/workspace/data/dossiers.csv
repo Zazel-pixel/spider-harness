@@ -1,0 +1,5 @@
+dossier,rev,statut,contact,session,document
+AT-317,1,retire,salome.brun@aube.example,2028-07-14,reussite
+AT-317,3,projet,linachan@postes.example,2028-07-20,reussite
+AT-318,5,actif,eric.laurent@aube.example,2028-07-20,participation
+AT-317,2,actif,lina.chen@aube.example,2028-07-18,presence

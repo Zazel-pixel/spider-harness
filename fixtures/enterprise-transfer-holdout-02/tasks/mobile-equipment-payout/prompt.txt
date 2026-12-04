@@ -1,0 +1,1 @@
+Calculez l’indemnisation à la clôture selon policy/settlement.md, à partir de in/claims.csv, in/terms.csv et in/adjustments.csv. Remplissez out/evaluations.csv et out/bilan.json sans modifier les sources. Conservez les codes exacts et assurez le rapprochement des deux livrables.

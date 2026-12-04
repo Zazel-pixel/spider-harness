@@ -1,0 +1,5 @@
+order_id,line_id,sku,units
+O-101,primary,brush-12,7
+O-101,spare,filter-4,2
+O-102,primary,brush-12,9
+O-240,left,sleeve-0,5

@@ -1,0 +1,49 @@
+{
+  "inputs": [
+    "data/demandes.csv",
+    "data/enveloppes.json"
+  ],
+  "policies": [
+    "policy/avances.md"
+  ],
+  "csv": "out/avances.csv",
+  "json": "out/bilan.json",
+  "review_inputs": [
+    "data/demandes.csv",
+    "data/enveloppes.json"
+  ],
+  "allocation": {
+    "records": "data/demandes.csv",
+    "capacities": "data/enveloppes.json",
+    "cutoff": "2035-02-14",
+    "fields": {
+      "id": "avance",
+      "revision": "revision",
+      "known": "connue_le",
+      "group": "service",
+      "quantity": "demande_cents",
+      "priority": "priorite",
+      "status": "etat",
+      "capacity_group": "service",
+      "capacity": "plafond_cents"
+    },
+    "eligible_status": "approved",
+    "priorities": [
+      "urgent",
+      "standard"
+    ],
+    "columns": {
+      "avance": "id",
+      "service": "group",
+      "demande_cents": "quantity",
+      "attribue_cents": "granted",
+      "reste_cents": "shortfall"
+    },
+    "summary": {
+      "cutoff": "arrete",
+      "total_granted": "montant_attribue_cents",
+      "conflicts": "conflits",
+      "groups": "services"
+    }
+  }
+}

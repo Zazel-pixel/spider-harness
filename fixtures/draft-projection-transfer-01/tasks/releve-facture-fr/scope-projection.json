@@ -1,0 +1,22 @@
+{
+  "inputs": ["dossier/fil.txt", "dossier/releve.csv", "dossier/regles.md"],
+  "draft": "out/reponse.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "releve", "situation", "etapes", "signature"],
+  "max_words": 115,
+  "recipient_source": {
+    "source": "dossier/fil.txt",
+    "starts_with": "Contact habilité actif : "
+  },
+  "fixed_sections": {
+    "salutation": {"text": "Bonjour,"},
+    "releve": {
+      "source": "dossier/releve.csv",
+      "delimiter": ";",
+      "where": {"dossier": "RF-8142", "etat": "actif"},
+      "columns": {"date": "date", "heure": "time", "montant": "text"},
+      "template": "Le relevé du {date} à {heure} indique un montant de {montant}."
+    },
+    "signature": {"text": "Équipe suivi des factures"}
+  }
+}

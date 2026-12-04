@@ -1,0 +1,3 @@
+2028-04-07 09:00 — Célia Moret, cliente (celia.moret@orme-verre.example) : Le créneau initial gêne la production. Pouvons-nous éviter toute coupure ? Copiez le prestataire Enzo si possible (enzo@atelier-rail.example).
+2028-04-08 10:00 — Célia : L’accueil peut donner accès à l’Atelier 3 par le Hall C.
+Note support : Nora Vale suit MX-204. Le diagnostic TR-19 reste interne.

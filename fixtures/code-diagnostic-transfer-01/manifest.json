@@ -1,0 +1,31 @@
+{
+  "suite_root": "{projet}/fixtures/code-diagnostic-transfer-01",
+  "rubric_path": "{projet}/fixtures/code-diagnostic-transfer-01/RUBRIC.md",
+  "probe_sha256": {
+    "probes/archive_pagination.py": "c3485754ad3b5e0d0ae22cebd5df7392475cb5916d09d8954efcceda95bbf9ff"
+  },
+  "tasks": [
+    {
+      "slug": "archival-register-pagination",
+      "category": "code",
+      "prompt_path": "{projet}/fixtures/code-diagnostic-transfer-01/tasks/archival-register-pagination/prompt.txt",
+      "oracle_path": "{projet}/fixtures/code-diagnostic-transfer-01/oracles/archival-register-pagination/check.py",
+      "workspace_path": "{projet}/fixtures/code-diagnostic-transfer-01/tasks/archival-register-pagination/workspace",
+      "prompt_sha256": "19236fd5aaeb423b8cb9066eeaf071ed1afed38bd133fc98d706020fbdd98bfb",
+      "oracle_sha256": "2f1f1c176d0293fe0780f9f906cdc0568138ed550eea266d3e48cfa286f53cdf",
+      "workspace_sha256": {
+        "README.md": "0208a11113387c72550ae9b02dd5d3e236fdd69d990dc917846f108faa7038bd",
+        "archive_registry/__init__.py": "cbbe6920926a34a350b51f4b0cd6498ad21280239ce95941234320129a351284",
+        "archive_registry/cursors.py": "90adf0a116673e7628154d96646f99a669ff642a8910bc0e238ff87f32e5edc4",
+        "archive_registry/errors.py": "2444ccabbfd67d6a8895934d8b41b90519e0d46b41f59c8192694f8a6f1f75f3",
+        "archive_registry/feed.py": "53fc3d36dd398485eae4d3f7155599531f16c3ab8df96b9677bd9dbe00f92f96",
+        "archive_registry/model.py": "3b55afb5454cef7771c4f32f19c8272bd13f5e70849080fa2a6bbc75c590df11",
+        "archive_registry/registry.py": "91a860e3676fa308adb7e2dba450e7a0cda3ac968b134313aac24453d4f1f184",
+        "archive_registry/schema.py": "d62a39d41c2f783ca133f9efe5487e76e279152dbd98cff76b510deff436ccd2",
+        "archive_registry/storage.py": "9997c1bd8e95c828eb639fa814428a76e9d375b85fc983771265f80f8a16ef40",
+        "docs/feed-contract.md": "cbfb38d8d84b5e5bbcc6dd5aeeb1b3e35f94b15959e7a282c343d5a79931cd1f",
+        "tests/test_registry.py": "3c1082094df7e7a9a0189472f468f155d45fd20078d84bc079a90178f5acdbdb"
+      }
+    }
+  ]
+}

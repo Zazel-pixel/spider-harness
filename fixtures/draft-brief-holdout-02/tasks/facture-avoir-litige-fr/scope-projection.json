@@ -1,0 +1,18 @@
+{
+  "inputs": ["dossier/fil.txt", "dossier/revisions.csv", "dossier/regles.md"],
+  "draft": "out/reponse.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "releve", "situation", "etapes", "signature"],
+  "max_words": 135,
+  "recipient_source": {"source": "dossier/fil.txt", "starts_with": "2035-04-04 à 14:50 — Contact habilité actif : "},
+  "fixed_sections": {
+    "salutation": {"text": "Bonjour,"},
+    "releve": {
+      "source": "dossier/revisions.csv",
+      "where": {"dossier": "AL-6815", "etat": "actif"},
+      "columns": {"date": "date", "heure": "time", "montant": "text"},
+      "template": "Le relevé du {date} à {heure} CEST indique {montant} à instruire."
+    },
+    "signature": {"text": "Équipe litiges fournisseurs"}
+  }
+}

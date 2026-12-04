@@ -1,0 +1,37 @@
+{
+  "inputs": ["data/stock.csv", "data/caps.json"],
+  "policies": ["policy/dispatch.md"],
+  "csv": "deliverables/dispatch.csv",
+  "json": "deliverables/summary.json",
+  "allocation": {
+    "records": "data/stock.csv",
+    "capacities": "data/caps.json",
+    "cutoff": "11:00",
+    "fields": {
+      "id": "batch",
+      "revision": "rev",
+      "known": "known",
+      "group": "zone",
+      "quantity": "qty",
+      "priority": "band",
+      "status": "status",
+      "capacity_group": "zone",
+      "capacity": "cap"
+    },
+    "eligible_status": "ready",
+    "priorities": ["U", "S"],
+    "columns": {
+      "batch": "id",
+      "zone": "group",
+      "asked": "quantity",
+      "granted": "granted",
+      "shortfall": "shortfall"
+    },
+    "summary": {
+      "cutoff": "cutoff",
+      "total_granted": "total_granted",
+      "conflicts": "conflicts",
+      "groups": "zones"
+    }
+  }
+}

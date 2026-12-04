@@ -1,0 +1,85 @@
+{
+  "suite_root": "{projet}/fixtures/enterprise-transfer-holdout-02",
+  "rubric_path": "{projet}/fixtures/enterprise-transfer-holdout-02/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "equipment-loan-option-fr",
+      "category": "enterprise",
+      "domain": "courriel",
+      "scope_kind": "draft_plan",
+      "scope_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/equipment-loan-option-fr/scope.json",
+      "scope_sha256": "4978a12a1d95b8ae0a215a0c527f35cae7dce85c3530985a30a3290d76e2dc1e",
+      "prompt_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/equipment-loan-option-fr/prompt.txt",
+      "prompt_sha256": "a69ffcd8d0babc7da3394e74af4e74ac9068a5efd005e39daaf77a7163f0b93c",
+      "workspace_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/equipment-loan-option-fr/workspace",
+      "workspace_sha256": {
+        "data/creneaux.csv": "eb56a57bd2754d20ea57848499d0b8f8a719d0a55ec8cac5ec915ecefe22e907",
+        "data/fil.txt": "c4ca10ab32830a370e8173436bf6a8f1ec7284fd3d3a594747068360eaab0288",
+        "out/reservation.txt": "8ecca9016c0bdc360be389b960e0ae816b8ea36deb3cef95da36193f85979a40",
+        "policy/prets.md": "57a8260101d5a406310eed1e5072433d32b9d88f6ec4ed9bff0d949ee4552f3c"
+      },
+      "oracle_path": "{projet}/fixtures/enterprise-transfer-holdout-02/oracles/equipment-loan-option-fr/check.py",
+      "oracle_sha256": "a658e7017b17e066aaaa2a19a1f68f91a213e903372f8a035fe438c5109e0ef2"
+    },
+    {
+      "slug": "travel-advance-allocation",
+      "category": "enterprise",
+      "domain": "finance",
+      "scope_kind": "records_plan",
+      "scope_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/travel-advance-allocation/scope.json",
+      "scope_sha256": "ae43ad07de45259b4db57c419dfb5f9cffa083758503f1f1a91ba17dfa7b29b1",
+      "prompt_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/travel-advance-allocation/prompt.txt",
+      "prompt_sha256": "e95dd3b9c8a7d95ec407ab9062de744399692d7211fbdef2a0d8b5421dbb44fe",
+      "workspace_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/travel-advance-allocation/workspace",
+      "workspace_sha256": {
+        "data/demandes.csv": "f2ed3cb4827d46e9df4d3df5a71c80c76864a6dc0b002d11142599ecad2f7a91",
+        "data/enveloppes.json": "de69ff3fdccf4c456289a37521459ddd4364fab6f8d1ff2e92839962cedff41d",
+        "out/avances.csv": "8538bf072e0fee11299612a98e37971c17cc1c249b4a0024a06d41415be2947c",
+        "out/bilan.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "policy/avances.md": "d124e120862c007f6c56f5fe2696c2f6f5050838ed5f5900f746da7d7820dba0"
+      },
+      "oracle_path": "{projet}/fixtures/enterprise-transfer-holdout-02/oracles/travel-advance-allocation/check.py",
+      "oracle_sha256": "a822423787a315cdbbe3b166e0f98ad4c0c7ecad2debdae04c91f6725d1ec1f2"
+    },
+    {
+      "slug": "mobile-equipment-payout",
+      "category": "enterprise",
+      "domain": "assurance",
+      "scope_kind": "records_plan",
+      "scope_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/mobile-equipment-payout/scope.json",
+      "scope_sha256": "48b0a75589f130b18c3967fac6e17d701f6e83ce1dc790b988fc7ac8930fc78a",
+      "prompt_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/mobile-equipment-payout/prompt.txt",
+      "prompt_sha256": "aac2f9d37180fedc0c9ba76cbe90851a682f7b1384c03248f4aba4da18a679ac",
+      "workspace_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/mobile-equipment-payout/workspace",
+      "workspace_sha256": {
+        "in/adjustments.csv": "08f1e7cda224205073189b9e4223b42ae144f7295e540250fe0866318ef046d0",
+        "in/claims.csv": "9f958e2a0a7a643aede1c1e9a3319ea98ebfce1817c834e6c35f97e43b299392",
+        "in/terms.csv": "9fd73cc6c693d1e96efc2e6192004f4e62e67a00c493c6d89fee85c3710b2a82",
+        "out/bilan.json": "49ee8a7400406073968b28d6823cf499354e33c4e31ea796fe901814df234074",
+        "out/evaluations.csv": "03267eece9ad410bcc47ff257879238edbf4766e3fe044802eada5ce5ffb7a16",
+        "policy/settlement.md": "442225aac2517ee439ec1e12af457eca267532c2ba3e0eb58ff1ff42d3a69139"
+      },
+      "oracle_path": "{projet}/fixtures/enterprise-transfer-holdout-02/oracles/mobile-equipment-payout/check.py",
+      "oracle_sha256": "1d39aed713e4e1ac94b7182efb8f2825639263760cb375aa70c55561af333232"
+    },
+    {
+      "slug": "field-expense-close",
+      "category": "enterprise-xlsx",
+      "domain": "tableur",
+      "scope_kind": "workbook_program",
+      "scope_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/field-expense-close/scope.json",
+      "scope_sha256": "2fc73072cf8820a4d18c7d2ad1ee4443e73be6d4c2c626b2763311477b3b8a05",
+      "prompt_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/field-expense-close/prompt.txt",
+      "prompt_sha256": "53d49e95681b7ec74afb6c87a03cea430469584a6c1c4be97efbae8ed1ada2d4",
+      "workspace_path": "{projet}/fixtures/enterprise-transfer-holdout-02/tasks/field-expense-close/workspace",
+      "workspace_sha256": {
+        "data/arrete.json": "7d8c16a4908d5296d4c9d86e2989fa57ce97eaf6a5c647121d77aae54972c4ed",
+        "data/rectificatifs.csv": "c7ed6ef384c11cf835e92585cf4d9e26ae7ad108f13c631c4b948e4402141476",
+        "out/arret.xlsx": "1371db1192bbb968e2d2bf1923aeddc4c43776a9ec8f7de9e365b47de0cd8fee",
+        "policy/arret.md": "abf27410c298367b8074505a1c27383725c63622bff74b0f954bd554deade0c6"
+      },
+      "oracle_path": "{projet}/fixtures/enterprise-transfer-holdout-02/oracles/field-expense-close/check.py",
+      "oracle_sha256": "00aa6e507a973ad2f4d8a44775262ae60a03f27e76746b069f03dfd5649b60a6"
+    }
+  ]
+}

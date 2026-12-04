@@ -1,0 +1,40 @@
+{
+  "suite_root": "{projet}/fixtures/enterprise-holdout-01",
+  "rubric_path": "{projet}/fixtures/enterprise-holdout-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "client-delivery-confirmation-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/enterprise-holdout-01/tasks/client-delivery-confirmation-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/enterprise-holdout-01/oracles/client-delivery-confirmation-fr/check.py",
+      "workspace_path": "{projet}/fixtures/enterprise-holdout-01/tasks/client-delivery-confirmation-fr/workspace",
+      "workspace_sha256": {
+        "in/contacts.csv": "d66d6bfdf520d1820181ed54ae667046264be2a8d53bc47ec17503e1e999a222",
+        "in/creneaux.csv": "03aea4c97ab3873ee76866a6911358d4aef54de8bf520734686e1e014db5c3ad",
+        "in/decisions.md": "4d49ac53898f3a5b7f399f1137c0276416129cd903461495f1081368eba3518d",
+        "in/fil.txt": "a6cadd722eb3dbb76cf35bf65c5ad5e268fa330754e7f25d33af52a822a49512",
+        "in/regles.md": "1934802a6a39e1a1abe23eaad072f385fe0e08197c53a45023b48e6133c51249",
+        "out/client.txt": "8f25dde9234efc3e296fda9909ba914fc87b8c1f0f4d9657b30ec59526409c5d"
+      },
+      "prompt_sha256": "12a219d9d1d76e5a0aa777a5684da10519bc7e4757060edeb9ba7fa966015ea0",
+      "oracle_sha256": "740868e30ca0f5090f63e21c81428631b8cb742db05d84d6871bb670269ab4d0"
+    },
+    {
+      "slug": "claims-intake-priority",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/enterprise-holdout-01/tasks/claims-intake-priority/prompt.txt",
+      "oracle_path": "{projet}/fixtures/enterprise-holdout-01/oracles/claims-intake-priority/check.py",
+      "workspace_path": "{projet}/fixtures/enterprise-holdout-01/tasks/claims-intake-priority/workspace",
+      "workspace_sha256": {
+        "data/evidence.csv": "71fdc140047a5da6847be2929c7470e5726837bc42a3df722de21aa3b402f6de",
+        "data/notices.csv": "aff6b76f6acb9cd664774e44eed9e2382b077e28d198770c59a223b7a9fc65d7",
+        "data/terms.json": "66bf8f35331b30d6b409b4fd965780b72d4e345741a27d5af57d6a6b903a2c38",
+        "deliverables/summary.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "deliverables/triage.csv": "c6cde0198b502235dc98ba1c2d826018c2e47e5a883c023663cb590c7f227efd",
+        "policy/triage.md": "f8acf020a925bf19cda31060f1f17a2a55c6bdd807795f18d6577da4fbc94e3c"
+      },
+      "prompt_sha256": "c1041283303ae1201c576708f3e689d8ad137403c1b09d098ca937593e580af3",
+      "oracle_sha256": "2fb06dc20cd24eeb28168e650d5741ecdf41a55aad739af1a94b6832ee6fdf37"
+    }
+  ]
+}

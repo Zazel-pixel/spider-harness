@@ -1,0 +1,4 @@
+{"id":"draft-tx-1","op":"submit","code":"TX-010","revision":1,"metadata":{"title":"Linen Study","year":1935,"tags":["linen"]}}
+{"id":"review-tx-1","op":"approve","code":"TX-010","revision":1}
+{"id":"release-tx-1","op":"publish","code":"TX-010","revision":1}
+{"id":"draft-tx-2","op":"submit","code":"TX-010","revision":2,"metadata":{"title":"Study in Linen","year":1936,"tags":["linen","study"]}}

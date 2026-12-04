@@ -1,0 +1,4 @@
+[
+  {"currency": "EUR", "basis_points": 175, "fixed_cents": 8},
+  {"currency": "USD", "basis_points": 220, "fixed_cents": 10}
+]

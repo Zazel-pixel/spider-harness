@@ -1,0 +1,73 @@
+{
+  "suite_root": "{projet}/fixtures/draft-brief-holdout-02",
+  "operator_briefs_sha256": "0cb1cc50b47b18b61e4f9895f2eb4aab6b7d69e9d14fce79a4763b86ae62e1e6",
+  "tasks": [
+    {
+      "slug": "contrat-couverture-exception-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/draft-brief-holdout-02/tasks/contrat-couverture-exception-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/draft-brief-holdout-02/oracles/contrat-couverture-exception-fr/check.py",
+      "workspace_path": "{projet}/fixtures/draft-brief-holdout-02/tasks/contrat-couverture-exception-fr/workspace",
+      "workspace_sha256": {
+        "data/dossiers.csv": "c21ac8884c25d1fda7127010c65a294ce7d14d0a775958335a88aa9105501ab3",
+        "data/fil.txt": "36ac908fef3a0c0b8a8ca838d0f7bd8269176bf3dad36127678d6d75209266af",
+        "out/reponse.txt": "4aa26a5f536b8df58da11407733ac8a8e966b341167d131ef015e63e43cc65b9",
+        "policy/exception.md": "ae8556659e84269cb05b1ae47b2b55a0f5c93f41ab7a13a92c19e05f75934013"
+      },
+      "prompt_sha256": "40f7a9fbc581c5ff4987c520973292aa753b43781e563380be35fe8efa279e42",
+      "oracle_sha256": "963a94debc545a16fa89cd11e9a1f2c9c8f695064af89130746aa8360b6958f6",
+      "operator_assets_sha256": {
+        "scope-template.json": "a62293e64e5cf02a4804bcc0b0f333423e0772a425e2878bf99d41680d4948e3",
+        "scope-projection.json": "b28c1957f5b37874f68b77230855fd8a8b9d930c4587e29a236db8e3e319c7f4",
+        "public.py": "50bce7c82c0be046cbcc8d47d93e7b7549f7a9874fdcba33d246473fc30bc6ed"
+      },
+      "public_feedback": {
+        "mail_format": "body_format",
+        "recipient": "recipient",
+        "case_reference": "subject_reference",
+        "exception_status": "commitment",
+        "amount": "amount",
+        "context": "schedule",
+        "deadline": "schedule",
+        "reply_channel": "reply_steps",
+        "disclosure": "confidentiality",
+        "signature": "sender_signature"
+      }
+    },
+    {
+      "slug": "facture-avoir-litige-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/draft-brief-holdout-02/tasks/facture-avoir-litige-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/draft-brief-holdout-02/oracles/facture-avoir-litige-fr/check.py",
+      "workspace_path": "{projet}/fixtures/draft-brief-holdout-02/tasks/facture-avoir-litige-fr/workspace",
+      "workspace_sha256": {
+        "dossier/fil.txt": "9df882cf544ca6d4e31431c790a85f7725dd273ef6c1a08cb03984de78da20c4",
+        "dossier/regles.md": "a3814e8d3994255117f1ec224d01cd77ee3ab0f94d2b163cfc74a330d0ef9b4b",
+        "dossier/revisions.csv": "54865429e5a1b00d4777bb796a0cfcb3975424fb33e67850b81fa7544220612f",
+        "out/reponse.txt": "2183517e3f7b79e039a64cf95b49de96b906a70fe9aaf23ac05f5c5a2b237ee5"
+      },
+      "prompt_sha256": "921bab1d0f70ae60f1f4ed0e0b2ebf3cd0ab9a2c97cc7421d01ab0f6f303ead5",
+      "oracle_sha256": "37ac5897dcc3685eaf9dd804035b8e98fb544ca18264eb3f2ce69fb2ba5a8084",
+      "operator_assets_sha256": {
+        "scope-template.json": "e3a776b8828e8f729926d6d3eb5fd423697de545d2bcf0d1c284a5e543aec61b",
+        "scope-projection.json": "2cc680351bec5382b0c699f0319a7b79c674665c723e9d0226fab232fa705e31",
+        "public.py": "8e761295110a1797afa19f247258bf395c05876e3234d93dbd6e57b1ff004601"
+      },
+      "public_feedback": {
+        "output_scope": "body_format",
+        "source_integrity": "body_format",
+        "draft_format": "body_format",
+        "paragraph_format": "body_format",
+        "recipient": "recipient",
+        "subject_reference": "subject_reference",
+        "active_record": "schedule",
+        "amount": "amount",
+        "deadline": "schedule",
+        "commitment": "commitment",
+        "reply_steps": "reply_steps",
+        "confidentiality": "confidentiality",
+        "signature": "sender_signature"
+      }
+    }
+  ]
+}

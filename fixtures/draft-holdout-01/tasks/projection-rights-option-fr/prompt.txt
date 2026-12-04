@@ -1,0 +1,3 @@
+Rédige en français une réponse pour le dossier DR-624 dans deliverables/client.txt. Appuie-toi sur data/fil.txt, data/creneaux.csv et policy/droits.md. Présente l’usage qui peut être mis en option, sa limite, les étapes avant toute projection et la suite sans réponse. Préserve les sources. Ce travail est un brouillon interne. Aucun courriel ne doit être envoyé.
+
+Commence par « À: » avec une seule adresse, puis « Objet: » avec la référence DR-624, puis une ligne vide. Dans le corps, utilise les dates AAAA-MM-JJ et les heures HH:MM avec le fuseau CEST. Au plus 145 mots dans le corps.

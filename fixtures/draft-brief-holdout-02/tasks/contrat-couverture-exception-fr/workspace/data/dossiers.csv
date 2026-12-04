@@ -1,0 +1,5 @@
+dossier,version,statut,materiel,incident,montant,limite,etat
+CX-617,2,archive,le groupe de froid d’atelier,2036-03-10,440,2036-03-17,accordé
+CX-617,4,brouillon,la pompe de circulation,2036-03-14,960,2036-03-22,justificatifs complets
+CX-671,2,opposable,la cuve de stockage,2036-03-11,1200,2036-03-21,accordé
+CX-617,3,opposable,le groupe de froid mobile,2036-03-12,680,2036-03-20,justificatifs incomplets

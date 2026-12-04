@@ -1,0 +1,5 @@
+order_id,revision,recorded_at,state,site,units,date,from_cet,to_cet
+RF-4726,R16,2027-03-16T10:15:00+01:00,draft,Quai Est,30,2027-03-18,08:00,10:00
+RF-4726,R14,2027-03-15T15:00:00+01:00,superseded,Quai Est,30,2027-03-18,08:00,10:00
+RF-4727,R17,2027-03-16T10:17:00+01:00,active,Quai Nord,18,2027-03-18,09:00,11:00
+RF-4726,R15,2027-03-16T09:35:00+01:00,active,Quai Est,18,2027-03-19,09:00,11:00

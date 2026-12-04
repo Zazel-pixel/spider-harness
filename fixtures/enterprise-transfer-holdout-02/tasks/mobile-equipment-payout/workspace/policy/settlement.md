@@ -1,0 +1,11 @@
+# Indemnisation des équipements mobiles — clôture du 20 juin 2034
+
+Le dossier est l'identifiant exact (majuscules et minuscules distinctes). Les couvertures, devises, clés d'ajustement et états sont également des codes sensibles à la casse. Ne regroupez jamais deux codes après normalisation.
+
+1. Associer la couverture et la devise du dossier à un terme connu **au plus tard le 2034-06-20 inclus** et en vigueur à la date d'incident. Retenir la date d'effet admissible la plus récente, puis le plus grand numéro de version à cette date. Une copie entièrement identique compte une seule fois. Plusieurs lignes distinctes encore à égalité imposent une revue. Sans terme, le motif est NO_COVER. Terme en conflit : COVER_TIE.
+2. Pour chaque couple dossier/ajustement, parmi les lignes connues à l'arrêté inclus, garder la révision maximale. Compter une copie exacte une fois. Toute égalité de révision entre lignes distinctes impose une revue pour le dossier, même si les états diffèrent. Si le terme est unique, le motif est DELTA_TIE. Les motifs de terme priment sur un conflit d'ajustement.
+3. Uniquement pour un dossier calculable : sommer en centimes signés les révisions d'ajustement retenues à l'état exact BOOKED et borner le brut à zéro. Déduire la franchise, borner à zéro, appliquer la part en points de base (10 000 pour 100 %), arrondir au centime le plus proche avec demi-centime vers le haut, puis appliquer le plafond. Proposer un montant même s'il est nul.
+
+Livrer une ligne par dossier, dans l'ordre lexicographique sensible à la casse. Colonnes exactes : dossier,devise,decision,motif,version,brut,franchise,part_bp,plafond,indemnite. Pour un calcul, EVALUATED et CALCULATED, nombres en centimes entiers. En revue, HOLD, motif exact et les six colonnes numériques vides.
+
+Le JSON contient exactement date_arrete (ISO), calcules, a_revoir, dossiers_revue (ordre lexicographique), ventilation. Ventilation indexée par code devise de tous les dossiers, y compris si aucun n'est calculable. Chaque devise porte calcules, a_revoir, brut_centimes, indemnite_centimes. Dans chaque devise, les totaux portent exclusivement sur les lignes EVALUATED du CSV. Préserver les données d'entrée et cette politique.

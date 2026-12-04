@@ -1,0 +1,7 @@
+{
+  "inputs": ["data/fil.txt", "data/creneaux.csv", "policy/droits.md"],
+  "draft": "deliverables/client.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "option_et_perimetre", "conditions_et_echeance", "expiration", "signature"],
+  "max_words": 145
+}

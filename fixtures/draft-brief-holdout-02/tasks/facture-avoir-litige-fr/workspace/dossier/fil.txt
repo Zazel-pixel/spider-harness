@@ -1,0 +1,4 @@
+AL-6815 — Atelier Nacre-Fer — contestation de la facture de reprise.
+2035-04-03 à 11:10 — L’ancien contact achat achats@nacre-fer.invalid transmet un devis annoté « avoir approuvé » ; il demande que le crédit soit déduit de la facture. Le devis n’est pas un bon de retour et aucun avoir n’a été émis.
+2035-04-04 à 14:50 — Contact habilité actif : AL-6815 Elise Gravier <factures@nacre-fer.invalid>. Ce contact remplace l’adresse achat. Le montant reste à instruire au vu de la ligne active. Aucun remboursement ni déduction n’est autorisé à ce stade.
+2035-04-04 à 15:42 — L’intermédiaire atelier@regie-ventoux.invalid demande à être copié. Demande reçue après l’arrêté et sans habilitation. Référence interne LIT-AT-044, confidentielle.

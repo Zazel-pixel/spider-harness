@@ -1,0 +1,15 @@
+ref,face,rev,known,qc,tag
+A1,R,1,10:04,ok,aa
+A1,V,2,11:31,fail,ba
+A2,V,1,10:22,ok,dd
+A4,R,1,10:20,ok,ab
+A3,R,1,10:13,ok,11
+A2,R,1,10:03,ok,cc
+A1,V,1,10:07,ok,bb
+A3,R,1,10:13,ok,22
+A4,V,1,11:31,ok,ff
+A4,R,1,10:20,ok,ab
+A2,V,2,11:08,fail,ed
+A5,R,1,11:30,ok,ab
+Q9,R,1,10:15,ok,xy
+A5,V,1,10:12,fail,xx

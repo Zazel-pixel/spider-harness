@@ -1,0 +1,1 @@
+"""Migalia Gamma coding harness."""

@@ -1,0 +1,3 @@
+Close the July 2027 USD service invoice for the fictional customer Northlake Books (NL-FABLE). Use the account roster, metering events, rate card and billing policy in the workspace.
+
+Populate the existing Invoice Detail and Invoice Totals tabs in deliverables/monthly_service_invoice.xlsx. Write the specified Excel formulas and include their stored numeric or text results. Complete deliverables/invoice-summary.json from the same reconciliation. Keep the two input tables, the billing policy, the untouched workbook parts and the workbook's layout. Deliver the populated workbook and JSON.

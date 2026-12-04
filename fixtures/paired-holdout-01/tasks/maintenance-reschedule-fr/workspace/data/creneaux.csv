@@ -1,0 +1,5 @@
+ticket,version,etat,date,debut,fin,lieu
+MX-204,3,annule,2028-04-14,09:00,10:00,Atelier 3
+MX-205,5,actif,2028-04-15,08:00,09:00,Atelier 1
+MX-204,5,brouillon,2028-04-16,13:00,14:00,Atelier 3
+MX-204,4,actif,2028-04-15,10:30,11:15,Atelier 3

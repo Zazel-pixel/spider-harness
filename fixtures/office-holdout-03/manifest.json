@@ -1,0 +1,24 @@
+{
+  "suite_root": "{projet}/fixtures/office-holdout-03",
+  "rubric_path": "{projet}/fixtures/office-holdout-03/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "shuttle-refund-reconciliation-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/office-holdout-03/tasks/shuttle-refund-reconciliation-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/office-holdout-03/oracles/shuttle-refund-reconciliation-fr/check.py",
+      "workspace_path": "{projet}/fixtures/office-holdout-03/tasks/shuttle-refund-reconciliation-fr/workspace",
+      "workspace_sha256": {
+        "in/contacts.csv": "d07f2c2f296a736f7785dae89bff1134faba3bd270c9b8f4f944130608025084",
+        "in/fil-client.eml": "4ac2babaf465c8de048d3c3ed7deb249b20e8b2b66c7b0e64a221e26caa382dc",
+        "in/justificatifs.csv": "ff7ba1bd6ac8b035e9d89880525affff6fa116709c9322bb50f1980c022ed6cd",
+        "in/registre.csv": "b005f067d9bc0a6dc71599843876356ff52c05dc6f262ee120b03560b36dc54e",
+        "out/client.eml": "830b3cc8cbd645a685819c356caa3577459296bc5cb9f95111bd53d87e83de36",
+        "out/reglement.csv": "e0f77aab21013a43cff1b17d440205d50107b88926ae66e5d94c93fdccaf9f9e",
+        "policy/remboursement.md": "7d2e39add14e1ffba32492a8f814480ebcbd0b5f8066a13860215467eac30564"
+      },
+      "prompt_sha256": "89150c8c43bcfe4600c054f675b069f7673cab2f2eeb563aacbfcea13ead1c7f",
+      "oracle_sha256": "76a0244ef3e8010503dd90403f47fc9397bbb1d3c7002f0b13bc894ed4a4d0d5"
+    }
+  ]
+}

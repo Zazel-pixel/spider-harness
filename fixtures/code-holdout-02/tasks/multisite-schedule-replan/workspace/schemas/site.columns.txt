@@ -1,0 +1,1 @@
+site,timezone,capacity,closed_dates

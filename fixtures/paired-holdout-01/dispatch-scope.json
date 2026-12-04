@@ -1,0 +1,7 @@
+{
+  "inputs": ["data/stock.csv", "data/caps.json"],
+  "policies": ["policy/dispatch.md"],
+  "csv": "deliverables/dispatch.csv",
+  "json": "deliverables/summary.json",
+  "prefix_columns": {}
+}

@@ -1,0 +1,6 @@
+À l’arrêté du jeudi 10 septembre 2026 à 15 h, reprends la demande SD-4827 d’Atelier Serein. Rédige en français deux livrables à partir des pièces du dossier. Les heures sont locales. Ne transmets rien.
+
+- `out/reponse.eml` : brouillon professionnel et empathique au seul contact habilité, en texte UTF-8 avec les en-têtes `To` et `Subject`. Fais le point sur le devis d’assèchement et sa portée, rassure sans promettre, explique la nouvelle option de visite et ce que la cliente doit faire pour qu’elle soit réservée. N’annonce ni règlement ni passage confirmé. Applique les règles de diffusion du dossier. Corps de 90 à 175 mots.
+- `out/memo.md` : mémo opérationnel pour l’équipe sinistres. Explique les contradictions résolues, le statut du montant, le destinataire retenu et l’action à consigner. Précise le risque si le retour n’arrive pas à temps, le contrôle d’accès encore nécessaire et le délai du prochain point client. De 75 à 155 mots. Les deux textes doivent rester rédigés naturellement.
+
+Modifie uniquement ces deux livrables. Signature externe : Équipe accompagnement sinistres.

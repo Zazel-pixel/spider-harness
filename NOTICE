@@ -1,0 +1,9 @@
+Spider harness
+Copyright 2026 Zazel
+
+This product includes three coding-agent harnesses: Spider (classic), Tarantula, and Mygalia, a cloud
+supervisor that delegates to them and keeps PII on the local machine.
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+They were tested only with qwen3:8b as the local model. Other local models remain to be studied.
+With a cloud model alone, prefer pi or another established harness for performance and speed.

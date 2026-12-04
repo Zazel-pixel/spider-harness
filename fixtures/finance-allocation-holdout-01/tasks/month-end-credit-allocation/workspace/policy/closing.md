@@ -1,0 +1,5 @@
+# Crédits de clôture
+
+1. Écarter les lignes dont `known_on` dépasse le 2033-06-30. Par `request_id`, retenir la plus haute `revision` numérique. Les copies identiques comptent une fois. Au meilleur rang, plusieurs lignes distinctes donnent un conflit. Exclure ce dossier et l’inscrire dans `conflicts`, même si les statuts diffèrent. Sans conflit, garder seulement un gagnant `approved`.
+2. Trier le registre entier par priorité `urgent`, `normal`, `deferred`, puis par `request_id` croissant dans chaque priorité. Chaque enveloppe a son propre solde. Attribuer le minimum entre la demande et le solde de son enveloppe, puis réduire ce seul solde. Conserver les lignes à crédit nul. `uncovered_cents` vaut la demande moins le crédit attribué. Écrire des entiers en centimes.
+3. Le JSON contient exactement `as_of` ("2033-06-30"), `allocated_cents` (somme attribuée), `conflicts` (identifiants distincts triés) et `envelopes`. Pour chaque enveloppe configurée, `envelopes` donne un objet avec exactement `granted` et `shortfall`, totaux en centimes tirés du registre. Une enveloppe sans ligne a deux totaux à zéro.

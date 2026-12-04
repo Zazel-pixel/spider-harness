@@ -1,0 +1,3 @@
+Correct the stock-reservation ledger. Shipments are fed a sequence of reservation events from several warehouses. Retries and revised holds currently leave the ledger inconsistent, and a rejected batch can affect later deliveries.
+
+Implement the contract in docs/reservation-contract.md through ReservationBook.apply_batch and ReservationBook.snapshot. Preserve the existing Python API, the CLI and its file formats. Keep the public tests passing. The workspace uses the Python standard library only. You can run python3 -m unittest discover -s tests and use the examples for a command-line smoke test.

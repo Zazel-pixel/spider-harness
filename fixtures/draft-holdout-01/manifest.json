@@ -1,0 +1,21 @@
+{
+  "suite_root": "{projet}/fixtures/draft-holdout-01",
+  "rubric_path": "{projet}/fixtures/draft-holdout-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "projection-rights-option-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/draft-holdout-01/tasks/projection-rights-option-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/draft-holdout-01/oracles/projection-rights-option-fr/check.py",
+      "workspace_path": "{projet}/fixtures/draft-holdout-01/tasks/projection-rights-option-fr/workspace",
+      "prompt_sha256": "2515d08e6faec55ce5ee5b26d8385ec855bdf0a5eb016db0cb3559a6408c761e",
+      "oracle_sha256": "3518e3a394cb54ac8f9e2120d86271e83b2d0abb93b8dd0bb456b8cd301fc19a",
+      "workspace_sha256": {
+        "data/creneaux.csv": "bdf13ae8ebbf8aef01122cbf4cc710dff346e8183f26c627a5628a50b78fd73d",
+        "data/fil.txt": "b4809c82928621849d3e9e512385b8ec74b8491445d48833771a4f697de42e81",
+        "deliverables/client.txt": "e3793551a117173ceccb8132c5661b00251b7508c0ab04cb3f65a73bb624815f",
+        "policy/droits.md": "e3e420b3c7ac1b87372999c2113dd9ae2d45a0d03adacef541c3b76bfe4fdc8e"
+      }
+    }
+  ]
+}

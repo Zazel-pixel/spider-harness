@@ -1,0 +1,38 @@
+{
+  "inputs": ["in/claims.csv", "in/terms.csv", "in/adjustments.csv"],
+  "policies": ["policy/settlement.md"],
+  "csv": "out/proposals.csv",
+  "json": "out/summary.json",
+  "payout": {
+    "items": "in/claims.csv",
+    "terms": "in/terms.csv",
+    "changes": "in/adjustments.csv",
+    "cutoff": "2032-05-10",
+    "item_fields": {"id": "claim", "category": "plan", "currency": "currency", "effective": "incident_on"},
+    "term_fields": {
+      "category": "plan", "currency": "currency", "effective": "effective_on", "known": "known_on",
+      "revision": "version", "deductible": "deductible_cents", "share": "share_bps", "cap": "cap_cents"
+    },
+    "change_fields": {
+      "id": "claim", "key": "adjustment", "known": "known_on", "revision": "revision",
+      "state": "state", "value": "delta_cents"
+    },
+    "included_state": "posted",
+    "share_denominator": 10000,
+    "statuses": {"calculated": "READY", "review": "REVIEW"},
+    "reasons": {
+      "calculated": "PROPOSED", "missing_term": "NO_TERM",
+      "term_conflict": "TERM_CONFLICT", "change_conflict": "ADJUSTMENT_CONFLICT"
+    },
+    "columns": {
+      "claim": "id", "currency": "currency", "status": "status", "reason": "reason",
+      "term_version": "revision", "gross_cents": "amount", "deductible_cents": "deductible",
+      "share_bps": "share", "cap_cents": "cap", "proposed_cents": "result"
+    },
+    "summary": {
+      "cutoff": "as_of", "calculated": "ready", "review": "review",
+      "review_ids": "review_claims", "groups": "by_currency"
+    },
+    "group_fields": {"calculated": "ready", "review": "review", "amount": "gross_cents", "result": "proposed_cents"}
+  }
+}

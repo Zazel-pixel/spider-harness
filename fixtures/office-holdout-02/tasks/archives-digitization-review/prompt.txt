@@ -1,0 +1,3 @@
+Prepare the internal digitization review for this fictional archive at 11:30 UTC. Follow policy/digitization.md and use data/catalog.json and data/captures.csv. Replace deliverables/triage.csv and deliverables/summary.json. Preserve the inputs. No records are published.
+
+Keep the CSV header and emit every catalog item sorted by ref. Count conflict-free accepted required faces in ready_faces and the total required faces in required_faces. The JSON keys are as_of (the string "11:30"), ready_items (sorted refs), conflicts (sorted "ref:face" strings for conflicting required faces), and by_collection. Include each collection with integer counts keyed READY, REVIEW, REJECT and WAIT, including zeros.

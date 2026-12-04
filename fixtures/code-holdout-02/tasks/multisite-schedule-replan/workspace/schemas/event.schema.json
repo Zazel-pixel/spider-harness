@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "required": ["job", "revision", "known_at", "status", "site", "local_start", "fold", "duration_minutes", "crew"],
+  "additionalProperties": false,
+  "properties": {
+    "job": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]{0,23}$"},
+    "revision": {"type": "integer", "minimum": 1, "maximum": 999999},
+    "known_at": {"type": "string", "description": "UTC timestamp with seconds and Z"},
+    "status": {"enum": ["booked", "cancelled"]},
+    "site": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]{0,23}$"},
+    "local_start": {"type": "string", "description": "Local timestamp without offset, to minute precision"},
+    "fold": {"enum": [0, 1]},
+    "duration_minutes": {"type": "integer", "minimum": 1, "maximum": 480},
+    "crew": {"type": "integer", "minimum": 1, "maximum": 16}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "suite_root": "{projet}/fixtures/enterprise-payout-holdout-03",
+  "rubric_path": "{projet}/fixtures/enterprise-payout-holdout-03/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "cold-chain-claims-closeout",
+      "category": "enterprise",
+      "domain": "assurance",
+      "scope_kind": "records_plan",
+      "scope_path": "{projet}/fixtures/enterprise-payout-holdout-03/tasks/cold-chain-claims-closeout/scope.json",
+      "scope_sha256": "2763a10e1e5d57ffdc329ce2c3dfc8dd2ae799d79cb9ce37fb76f10c88233ced",
+      "prompt_path": "{projet}/fixtures/enterprise-payout-holdout-03/tasks/cold-chain-claims-closeout/prompt.txt",
+      "prompt_sha256": "e4c583dc359e5533090f708301df802b28b47773337885e3844b403db9862b0a",
+      "workspace_path": "{projet}/fixtures/enterprise-payout-holdout-03/tasks/cold-chain-claims-closeout/workspace",
+      "workspace_sha256": {
+        "livrables/bilan.json": "accb19e7bc0c939f4533e004b801cd0e58f65c38fab74220f530425f3dc54fb3",
+        "livrables/indemnites.csv": "a239964437f7a921793fd49ef3fd2eb99a9d7f4f71e9fdb77a2c1a0fd4bd5378",
+        "regles/arrete.md": "e7d5a633e091220d1278dde6ae5f4fbcfaba38d2fd320650676e1258c139e69a",
+        "sources/baremes.csv": "44c63ca47f3cd105226fee2b36543420fbee26b7b6ef392e03e64c6fca4440ec",
+        "sources/mouvements.csv": "5a2c1be7428edb2c4073b44653c0a8661acc9ad4e383d732bb05314865d4d6ce",
+        "sources/sinistres.json": "3d73a7db7c674434a4ec0ba30b8068e0f8a0169e9240e59ee5819b1f1ef4d871"
+      },
+      "oracle_path": "{projet}/fixtures/enterprise-payout-holdout-03/oracles/cold-chain-claims-closeout/check.py",
+      "oracle_sha256": "4a65ffb00e1b017c31643ddc5d26bd33aff811bf50ec8c1a32bcea207c4a8227"
+    }
+  ]
+}

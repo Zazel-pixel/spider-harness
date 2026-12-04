@@ -1,0 +1,16 @@
+[M00] Commande RF-4726 — Ferrole Studio — 30 balises de poste, livraison initiale en un lot.
+
+[M01] 2027-03-12 11:10 CET — Paul Liron, acheteur sortant (paul.liron@ferrole.example)
+Pouvez-vous me confirmer les 30 balises le 2027-03-18 ? Si le délai glisse, j’avais évoqué un avoir commercial de 220 EUR avec votre chargé de compte. Merci de répondre à tous.
+
+[M05] 2027-03-16 10:12 CET — Jonas Vaire, installateur sous-traitant (jonas@pose-vrai.example)
+J’ai reçu le transfert du fil. Pouvez-vous me garder en copie de la réponse ? Mon équipe prendrait tout le 2027-03-18, le créneau du jeudi figure encore dans notre planning.
+
+[M03] 2027-03-15 17:20 CET — Inès Roussel (ines.roussel@ferrole.example)
+Le démarrage du chantier est maintenu. Il nous faut au moins 18 balises pour le démarrage. Une arrivée au Quai Est est possible à partir de 09:00. Paul a changé d’équipe. À dater de la mise à jour des habilitations, j’assurerai la décision de réception.
+
+[M06] 2027-03-16 10:20 CET — Inès Roussel (ines.roussel@ferrole.example)
+Pour notre décision, précisez le volume disponible, ce que vous savez du solde, et dites-moi quand répondre. L’équipe du Quai Est prépare l’accès. Jonas peut attendre mon compte rendu. Merci.
+
+[M02] 2027-03-13 08:40 CET — Lucie Corven, équipe compte (interne)
+J’ai évoqué un scénario de report en un seul camion et un geste éventuel pour revue Finance. Les premiers estimatifs ne valent pas validation client.

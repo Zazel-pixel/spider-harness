@@ -1,0 +1,11 @@
+{
+  "workbook": "deliverables/cloture_prets.xlsx",
+  "sheets": ["Mouvements", "Equipements", "Sites", "Synthese", "Exceptions"],
+  "inputs": ["data/affectations.csv", "data/cloture.json"],
+  "policies": ["policy/cloture.md"],
+  "targets": [
+    {"sheet": "Exceptions", "range": "A2:F11"},
+    {"sheet": "Synthese", "range": "B2:C11"}
+  ],
+  "header_rows": {"Mouvements": 1, "Equipements": 1, "Sites": 1, "Synthese": 1, "Exceptions": 1}
+}

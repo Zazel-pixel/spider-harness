@@ -1,0 +1,84 @@
+{
+  "inputs": [
+    "sources/sinistres.json",
+    "sources/baremes.csv",
+    "sources/mouvements.csv"
+  ],
+  "policies": [
+    "regles/arrete.md"
+  ],
+  "csv": "livrables/indemnites.csv",
+  "json": "livrables/bilan.json",
+  "review_inputs": [
+    "sources/sinistres.json",
+    "sources/baremes.csv",
+    "sources/mouvements.csv"
+  ],
+  "payout": {
+    "items": "sources/sinistres.json",
+    "terms": "sources/baremes.csv",
+    "changes": "sources/mouvements.csv",
+    "cutoff": "2036-11-18T18:00:00Z",
+    "item_fields": {
+      "id": "ref",
+      "category": "garantie",
+      "currency": "monnaie",
+      "effective": "incident"
+    },
+    "term_fields": {
+      "category": "garantie",
+      "currency": "monnaie",
+      "effective": "effet",
+      "known": "publie",
+      "revision": "version",
+      "deductible": "franchise",
+      "share": "taux_pct",
+      "cap": "maximum"
+    },
+    "change_fields": {
+      "id": "ref",
+      "key": "piece",
+      "known": "recu",
+      "revision": "edition",
+      "state": "etat",
+      "value": "montant"
+    },
+    "included_state": "COMPTABILISE",
+    "share_denominator": 100,
+    "statuses": {
+      "calculated": "CALCULE",
+      "review": "REVUE"
+    },
+    "reasons": {
+      "calculated": "PROPOSITION",
+      "missing_term": "SANS_BAREME",
+      "term_conflict": "BAREME_CONFLIT",
+      "change_conflict": "PIECE_CONFLIT"
+    },
+    "columns": {
+      "ref": "id",
+      "monnaie": "currency",
+      "statut": "status",
+      "motif": "reason",
+      "version": "revision",
+      "brut": "amount",
+      "franchise": "deductible",
+      "taux_pct": "share",
+      "maximum": "cap",
+      "versement": "result"
+    },
+    "summary": {
+      "cutoff": "arrete",
+      "calculated": "proposes",
+      "review": "revues",
+      "review_ids": "dossiers_revue",
+      "groups": "devises"
+    },
+    "group_fields": {
+      "calculated": "proposes",
+      "review": "revues",
+      "amount": "brut",
+      "result": "versement"
+    }
+  }
+}

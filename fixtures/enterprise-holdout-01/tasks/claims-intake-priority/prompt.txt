@@ -1,0 +1,3 @@
+Prepare the internal intake queue as of 2028-04-15 for this fictional insurer. Use the complete notices, policy terms, evidence register and instructions in the workspace.
+
+Populate deliverables/triage.csv and deliverables/summary.json. Apply the specified time cutoffs, revision and conflict rules, reason precedence, queue order and provisional calculations. Leave the input files intact. The outputs are internal administrative records. Do not send notices or make actual coverage or payment decisions.

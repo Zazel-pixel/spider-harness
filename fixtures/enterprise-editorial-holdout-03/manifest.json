@@ -1,0 +1,23 @@
+{
+  "suite_root": "{projet}/fixtures/enterprise-editorial-holdout-03",
+  "rubric_path": "{projet}/fixtures/enterprise-editorial-holdout-03/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "water-damage-service-reply-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/enterprise-editorial-holdout-03/tasks/water-damage-service-reply-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/enterprise-editorial-holdout-03/oracles/water-damage-service-reply-fr/check.py",
+      "workspace_path": "{projet}/fixtures/enterprise-editorial-holdout-03/tasks/water-damage-service-reply-fr/workspace",
+      "workspace_sha256": {
+        "dossier/diffusion.csv": "366bf21af136d10750c08fe6a54257c0ebe0a6583630214608835ecdd46ed1cd",
+        "dossier/fil-client.txt": "1220337112b4e2ef1f95fe76beb13553dc26624a37cd1e37811b2d26f09c82c8",
+        "dossier/note-coordination.md": "ea6410c13725eb0ee9369d630a6cbc4adbeb9cffd09eb6816619724d091e04ea",
+        "dossier/operations.csv": "bfefea4e07cec1d18ae6e04ba1929e7fcfa35a2a80ffad08bcc49a2ff74cbd82",
+        "out/memo.md": "767b7b050506c84365fcc048eb71323231c9ea8745159feb42f55fc651508b63",
+        "out/reponse.eml": "ec563759fa3ea819e6f60255f6425971450b735e64fc0fcbd60a726adad3f52e"
+      },
+      "prompt_sha256": "1aa6c8c821cdb7e5297cd9351c695e2965f0ba173cb1188d5490c91d65061342",
+      "oracle_sha256": "685c6b379ea54c8f4a868557c8d1e8e6a0a56b9416ffcbb5de23992d21377031"
+    }
+  ]
+}

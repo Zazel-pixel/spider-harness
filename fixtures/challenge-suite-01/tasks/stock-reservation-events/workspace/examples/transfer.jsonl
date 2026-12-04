@@ -1,0 +1,2 @@
+{"event_id":"H1","reservation":"Order-1","revision":1,"action":"hold","warehouse":"EAST","sku":"BRACKET","quantity":4}
+{"event_id":"H2","reservation":"Order-1","revision":2,"action":"hold","warehouse":"WEST","sku":"BRACKET","quantity":3}

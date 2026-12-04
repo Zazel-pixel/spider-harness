@@ -1,0 +1,10 @@
+RF-8142 — Atelier Rivage-Pli — Suivi de la facture d'octobre
+
+2034-11-05, message d'ouverture
+L'ancienne adresse achats@atelier-rivage-pli.example a demandé à recevoir un état de règlement. Le service a repris le montant de la ligne d'ouverture; aucune confirmation bancaire n'a été envoyée.
+
+2034-11-11, 09:42, mise au point du suivi
+Contact habilité actif : RF-8142 facturation@atelier-rivage-pli.example
+Utiliser ce seul contact pour le suivi. L'adresse du message d'ouverture n'est plus habilitée.
+L'écriture active dans releve.csv est un crédit provisoire en attente de rapprochement. La banque affiche une raison sociale abrégée, ce qui ne permet pas de confirmer le règlement de cette facture.
+Le contact demande comment nous faire parvenir son justificatif PDF d'émission du virement. Le dépôt et le retour dans ce fil doivent suivre regles.md.

@@ -1,0 +1,8 @@
+societe,campagne,numero_version,reference_temps,habilitation,identite,courriel
+atelier-cap,RVC-208,1,2026-09-03T11:00:00-04:00,AUTORISE,Émile Roy,emile.roy@atelier-cap.example.invalid
+atelier-cap,RVC-208,2,2026-09-07T16:00:00Z,REVOQUE,Émile Roy,emile.roy@atelier-cap.example.invalid
+atelier-cap,RVC-208,3,2026-09-08T18:00:00+02:00,AUTORISE,Léonie Martel,leonie.martel@atelier-cap.example.invalid
+atelier-cap,RVC-208,3,2026-09-08T18:00:00+02:00,AUTORISE,Léonie Martel,leonie.martel@atelier-cap.example.invalid
+atelier-cap,RVC-208,4,2026-09-08T16:00:01Z,AUTORISE,Alain Gagnon,alain.gagnon@atelier-cap.example.invalid
+atelier-cap,RVC-207,20,2026-09-07T15:30:00Z,AUTORISE,Magali Noël,magali.noel@atelier-cap.example.invalid
+littoral-location,RVC-208,21,2026-09-07T15:20:00Z,AUTORISE,Nadia Boucher,nadia.boucher@littoral.example.invalid

@@ -1,0 +1,6 @@
+[
+  {"service":"atelier","plafond_cents":10000},
+  {"service":"commerces","plafond_cents":5500},
+  {"service":"formation","plafond_cents":0},
+  {"service":"reserve","plafond_cents":9000}
+]

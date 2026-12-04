@@ -1,0 +1,3 @@
+Prépare une réponse en français pour le dossier AT-317 dans deliverables/client.txt. Appuie-toi sur data/fil.txt, data/dossiers.csv et policy/attestation.md. Explique la correction envisageable, la validation attendue, son délai et la suite sans réponse. Préserve les pièces. Aucun envoi ni édition d’une attestation.
+
+Écris une ligne « À: » avec une seule adresse, puis « Objet: » avec la référence, puis une ligne vide. Dans le corps, dates AAAA-MM-JJ, heure HH:MM CEST. Au plus 145 mots.

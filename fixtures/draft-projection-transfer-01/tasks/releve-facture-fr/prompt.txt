@@ -1,0 +1,13 @@
+Prépare une réponse en français sur le rapprochement de la facture d'Atelier Rivage-Pli. L'arrêté du dossier est le 2034-11-11 à 10 h, heure locale. Consulte les trois pièces de dossier/. Écris uniquement dans out/reponse.txt. Ne transmets rien.
+
+À : seul contact habilité sur le dossier. Aucune copie ni autre destinataire.
+Objet: avec la référence RF-8142. Ajoute un libellé de suivi adapté.
+
+Le corps comporte cinq paragraphes séparés par une ligne vide, dans cet ordre :
+1. La salutation « Bonjour, » seule.
+2. Une phrase de relevé avec la date ISO (AAAA-MM-JJ), l'heure locale (HH:MM) et le montant écrit exactement comme dans la ligne active de l'export.
+3. La situation du rapprochement. Explique sobrement le caractère provisoire de l'écriture et l'absence de confirmation du règlement.
+4. Les prochaines étapes pour que le client fournisse la preuve et nous informe du dépôt. Applique le canal et le contenu du retour prévus par les règles.
+5. La signature « Équipe suivi des factures » seule.
+
+Reste entre 55 et 115 mots dans le corps. Ne recopie ni note interne ni renseignement d'un autre dossier. Ne promets ni règlement, ni remboursement, ni délai de crédit.

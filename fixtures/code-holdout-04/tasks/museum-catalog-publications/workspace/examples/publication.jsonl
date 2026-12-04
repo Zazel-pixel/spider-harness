@@ -1,0 +1,6 @@
+{"id":"draft-dr-1","op":"submit","code":"DR-099","revision":1,"metadata":{"title":"Harbour in Fog","year":1892,"tags":["harbours","sketches"]}}
+{"id":"review-dr-1","op":"approve","code":"DR-099","revision":1}
+{"id":"release-dr-1","op":"publish","code":"DR-099","revision":1}
+{"id":"draft-ce-4","op":"submit","code":"CE-012","revision":4,"metadata":{"title":"Blue Bowl","year":1910,"tags":["bowls","stoneware"]}}
+{"id":"review-ce-4","op":"approve","code":"CE-012","revision":4}
+{"id":"release-ce-4","op":"publish","code":"CE-012","revision":4}

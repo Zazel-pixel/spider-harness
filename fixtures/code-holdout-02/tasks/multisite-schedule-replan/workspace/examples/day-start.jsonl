@@ -1,0 +1,2 @@
+{"job":"PUMP-1","revision":1,"known_at":"2028-07-14T07:20:00Z","status":"booked","site":"PAR","local_start":"2028-07-14T09:00","fold":0,"duration_minutes":60,"crew":2}
+{"job":"VALVE-4","revision":2,"known_at":"2028-07-14T07:40:00Z","status":"booked","site":"NYC","local_start":"2028-07-14T10:00","fold":0,"duration_minutes":60,"crew":3}

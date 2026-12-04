@@ -1,0 +1,8 @@
+reference,heure,service,evenement,montant_eur,detail
+SD-4827,09:03,Accueil,PREVISION,684.00,Estimation avant avis de l’équipe sinistres
+SD-4827,09:07,Planning,PREVISION,,Ancien créneau du 10 septembre de 16 h à 18 h
+SD-4872,13:10,Planning,RESERVE,684.00,Remplacement complet du déshumidificateur chez un autre assuré
+SD-4827,14:32,Planning,ANNULE,,Ancien créneau de 16 h à 18 h annulé : accès au local non confirmé
+SD-4827,14:40,Sinistres,DEVIS_PROVISOIRE,684.00,Assèchement d’urgence seul ; ni accord définitif de prise en charge ni règlement ; coût TTC
+SD-4827,14:48,Planning,OPTION,,Vendredi 11 septembre de 9 h à 11 h si réponse jeudi 10 au plus tard à 17 h et accès validé par le planning
+SD-4827,15:11,Planning,OPTION,,Samedi 12 septembre de 10 h à 12 h : changement de planning parvenu après l’arrêté

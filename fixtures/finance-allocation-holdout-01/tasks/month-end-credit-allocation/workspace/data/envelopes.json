@@ -1,0 +1,7 @@
+[
+  {"envelope":"SUPPORT","limit_cents":3600},
+  {"envelope":"COMPLIANCE","limit_cents":0},
+  {"envelope":"OPS","limit_cents":5600},
+  {"envelope":"TRAINING","limit_cents":900},
+  {"envelope":"GROWTH","limit_cents":4300}
+]

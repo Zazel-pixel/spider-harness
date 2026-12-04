@@ -1,0 +1,1 @@
+Repair preferences.build and its input validation to implement contract.md. Keep its signature. Edit only preferences.py and validators.py. Use the independent check before finishing.

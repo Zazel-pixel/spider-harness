@@ -1,0 +1,17 @@
+request_id,revision,known_on,envelope,requested_cents,priority,status
+R103,1,2033-06-28,OPS,800,deferred,approved
+R101,2,2033-06-26,OPS,3200,urgent,approved
+R108,3,2033-06-30,GROWTH,3150,urgent,approved
+R104,4,2033-06-30,SUPPORT,1800,urgent,withdrawn
+R102,2,2033-07-01,OPS,1100,urgent,approved
+R105,3,2033-06-30,SUPPORT,1250,normal,approved
+R106,1,2033-06-20,SUPPORT,2300,urgent,approved
+R109,1,2033-06-27,GROWTH,2000,deferred,approved
+R104,1,2033-06-29,SUPPORT,1100,urgent,approved
+R107,1,2033-06-28,COMPLIANCE,700,urgent,approved
+R102,1,2033-06-28,OPS,3800,normal,approved
+R104,4,2033-06-30,SUPPORT,1800,urgent,approved
+R105,3,2033-06-30,SUPPORT,1250,normal,approved
+R110,1,2033-07-01,COMPLIANCE,900,normal,approved
+R101,10,2033-06-30,OPS,2700,urgent,approved
+R106,2,2033-06-30,SUPPORT,2300,urgent,withdrawn

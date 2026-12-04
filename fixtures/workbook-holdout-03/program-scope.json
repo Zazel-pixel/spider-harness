@@ -1,0 +1,11 @@
+{
+  "workbook": "deliverables/parc-impression.xlsx",
+  "sheets": ["Journal actif", "Suivi par parc", "Bilan ateliers"],
+  "header_rows": {"Journal actif": 1, "Suivi par parc": 1, "Bilan ateliers": 1},
+  "inputs": ["data/rectificatifs.csv", "data/alias.json"],
+  "policies": ["policy/cloture.md"],
+  "targets": [
+    {"sheet": "Suivi par parc", "range": "D2:H11"},
+    {"sheet": "Bilan ateliers", "range": "B2:E4"}
+  ]
+}

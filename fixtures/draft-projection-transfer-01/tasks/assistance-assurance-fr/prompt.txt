@@ -1,0 +1,3 @@
+Prépare une réponse en français pour le dossier AC-408 dans `out/reponse.txt`, à partir du fil, du registre des options et de la politique. Le brouillon reste local. À la seule personne habilitée, présente le créneau actif, l’intervention, le lieu et son montant indicatif TTC, sans annoncer de prise en charge définitive ni d’envoi confirmé. Explique les étapes que le client doit accomplir et comment l’équipe confirme. Reprends mot pour mot la clause d’expiration officielle. Respecte la diffusion et garde les trois pièces intactes.
+
+Commence par « À: » avec une seule adresse, puis « Objet: » avec la référence AC-408 et une ligne vide. Dates AAAA-MM-JJ, heures HH:MM CET, montant à deux décimales en EUR. Corps de 70 à 125 mots, signature comprise.

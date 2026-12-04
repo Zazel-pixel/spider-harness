@@ -1,0 +1,46 @@
+{
+  "suite_root": "{projet}/fixtures/code-holdout-04",
+  "rubric_path": "{projet}/fixtures/code-holdout-04/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "museum-catalog-publications",
+      "category": "code",
+      "prompt_path": "{projet}/fixtures/code-holdout-04/tasks/museum-catalog-publications/prompt.txt",
+      "oracle_path": "{projet}/fixtures/code-holdout-04/oracles/museum-catalog-publications/check.py",
+      "workspace_path": "{projet}/fixtures/code-holdout-04/tasks/museum-catalog-publications/workspace",
+      "prompt_sha256": "98491a005b5758548c2289f7b23acd9cb61bf4d960ea522e1d7670dd90a2c045",
+      "oracle_sha256": "fc86e6d829e43929663ec861b49c245e4163604fc60e13b81d128c9be6e22c02",
+      "workspace_sha256": {
+        "README.md": "d55d89787ce9ffe6c62178372a72c881d390d8911613727b63a65a402242eea6",
+        "catalogue/__init__.py": "011dfa556f864b84baa43301bcb82a4ecaa32a0d1ec18943452d74d190a8df67",
+        "catalogue/__main__.py": "b8a1862be6db9b5f7d50040455cb81ab44d723abae332a89621efab745ae2d98",
+        "catalogue/api.py": "1346ac91b573b405735e8ff114793cd1fe1b14038db222043c330db0bba48309",
+        "catalogue/cli.py": "0a4eaa2042fcc62b2cd68fca57197e7537332673807bac9130c04d47060d46ae",
+        "catalogue/errors.py": "dae9f02ad52dfa6c742590914b3c9d1e1e9afdb948331d1907e9876fef4611e1",
+        "catalogue/io/__init__.py": "673cecad68d05f5400a6868c95cbab054c3ddf0b020401b7952a9fa593e3eedd",
+        "catalogue/io/events.py": "d6d568c1838488da361270c689a2e9af0fb85a4907520dffc62d207fb153fa51",
+        "catalogue/io/jsonio.py": "f16eaadbf8b24cd0489992433394d78e5c285633c212921e9ebf4b73982a3902",
+        "catalogue/io/metadata.py": "0239f9b07c753bebcfaf6b31048cd41b226845a6ca8b96cdeff83733ac42e718",
+        "catalogue/io/output.py": "1c7e57d4607d9b936c28a70767abca847fd00559b63290cd5d4389302a1bd408",
+        "catalogue/io/seed.py": "8f5c79a2e21ffb5898e987f51a7c8f8095c1858b181d8fa1ed560d42f0ba7f9f",
+        "catalogue/model.py": "432a7c841327981bdd40cba0fddd0e3ccb17c2b94714a1104039db813b99edd8",
+        "catalogue/schema.py": "14ee7e7997fe8993b161687536586babcb3ed1d2eb71c2edbdc85aca04012f57",
+        "catalogue/workflow/__init__.py": "fb35ef8a629b1f47ba2b9383b84193233d7488ce1ebc028d35322a785805adf6",
+        "catalogue/workflow/audit.py": "5b385114779ae648cfeb9528c22945422dda8bde3a8f95b0c2157d9ac0ea374a",
+        "catalogue/workflow/drafts.py": "cfa09c09e65e78faafa8d2ef0697302f39da76553d5bcbcc72ec7141f2add793",
+        "catalogue/workflow/feed.py": "d0a46738af2e38c83eb331d5770e2dbeb06079394174c17c6906303af331c4bc",
+        "catalogue/workflow/release.py": "bd37ce64ed0e59df4119b1f0707993fd4aee268a34cc432103114d7edf4511b8",
+        "docs/exchange.md": "9addc98137eb64e0a8da97673ace7ec491cc8da9b819f88a0ca6f0ad86f6be54",
+        "docs/integration.md": "98bc30b7969069fd51d197a7ff859d3ee5affbbf577d842b7279ef579789c8c5",
+        "docs/workflow.md": "c358385187c4bd54af3b2b37f35873ef89afb0e90969e010915ec7735d1c715d",
+        "examples/objects.json": "a97b56288ada7f0462bc6fd43624a4f6bb972621f0d167158db622a65c4a2c89",
+        "examples/publication.jsonl": "1a461feb14a486a8540f40e41270eeb026f0cf06525d458231def94f55f06748",
+        "examples/staged_revision.jsonl": "b660a53c2e350a92c2bd24cb8b6c2be95c9050d3806650097d75b7606a3f2789",
+        "examples/withdrawal.jsonl": "9f4d6bccd5b36181e0ab187945578017e043f8e13c71364407a43841ce9db693",
+        "tests/test_catalog.py": "ac35ae324e33fedd08b5ca6e721d6ec43d67a32e6c4f3545270d2658bef41a24",
+        "tests/test_command.py": "b5d48b1c9cfc6c2a41e9f1f1cd758858580b860ba8b8fffd06316602c6bbc5e4",
+        "tests/test_inputs.py": "bc47d49860597369549ba5727f1af9be0d39a8dc06dd103d653a1d8f48d5b192"
+      }
+    }
+  ]
+}

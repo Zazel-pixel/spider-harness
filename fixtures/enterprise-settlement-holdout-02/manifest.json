@@ -1,0 +1,25 @@
+{
+  "suite_root": "{projet}/fixtures/enterprise-settlement-holdout-02",
+  "rubric_path": "{projet}/fixtures/enterprise-settlement-holdout-02/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "fleet-equipment-settlement-cad-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/enterprise-settlement-holdout-02/tasks/fleet-equipment-settlement-cad-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/enterprise-settlement-holdout-02/oracles/fleet-equipment-settlement-cad-fr/check.py",
+      "workspace_path": "{projet}/fixtures/enterprise-settlement-holdout-02/tasks/fleet-equipment-settlement-cad-fr/workspace",
+      "prompt_sha256": "40c4c38ca390c2732d3439f33121d00b45507db61f30ca2a0cffa8f6e8e0fa45",
+      "oracle_sha256": "f0cbafb8dfa9cb9e96de93dc35d69f768bc80655b000b1f6055a3db5ca95fbc5",
+      "workspace_sha256": {
+        "out/avis.eml": "e4f5303fd860f14ddd523372c255d98bb18d5de2953801c8f6ac2201c13a6b60",
+        "out/propositions.csv": "b9e730340058dc9dab8124a8546923ab1af75d83cc716cc67b6d9249301f2827",
+        "regles/liquidation.md": "e1b343d645de90e9875aa176decd19d3420e63748ab97a9e258c90ae4c6e7a27",
+        "sources/attestations.csv": "8639bccc84cca168e6bf730ca24197767209db8599b9c8600f7e5cba48aab929",
+        "sources/mandats.csv": "1e48e54687b1cc8d55e299f7592c597180a4c6b7e2f19dcaf62c3fbfd0c1f133",
+        "sources/reclamations.csv": "138cb549f748459cb9b1ffdfe9b35c90d9ba1a419435a6399cd3c7a4fe9c7b4f"
+      },
+      "records_scope_path": "{projet}/fixtures/enterprise-settlement-holdout-02/tasks/fleet-equipment-settlement-cad-fr/scope-records-plan.json",
+      "records_scope_sha256": "e97366dad203595d0ea6b47020f4c634e7e110ed876f0b7daf95f07c461fb6ce"
+    }
+  ]
+}

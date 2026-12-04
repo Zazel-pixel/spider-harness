@@ -1,0 +1,19 @@
+{
+  "inputs": ["data/fil.txt", "data/options.csv", "policy/assistance.md"],
+  "draft": "out/reponse.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "proposition", "validation", "expiration", "signature"],
+  "max_words": 125,
+  "recipient_source": {"source": "data/fil.txt", "starts_with": "2034-02-09 — Référente habilitée "},
+  "fixed_sections": {
+    "salutation": {"text": "Bonjour,"},
+    "proposition": {
+      "source": "data/options.csv",
+      "where": {"dossier": "AC-408", "etat": "actif"},
+      "columns": {"date": "date", "debut": "time", "fin": "time", "intervention": "text", "lieu": "text", "montant": "text"},
+      "template": "Option le {date} de {debut} à {fin} CET : {intervention}, {lieu}, pour un montant indicatif de {montant} EUR TTC."
+    },
+    "expiration": {"source": "policy/assistance.md", "starts_with": "Sans réponse complète"},
+    "signature": {"text": "Nora Tissot, équipe Assistance Atelier"}
+  }
+}

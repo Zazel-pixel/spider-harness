@@ -1,0 +1,8 @@
+contact_id,order_id,effective_at,addr,role,state
+C07,RF-4726,2027-03-15T16:30:00+01:00,quai.est@ferrole.example,site_reception,authorized
+C03,RF-4726,2027-03-12T08:00:00+01:00,paul.liron@ferrole.example,order_owner,authorized
+C10,RF-4726,2027-03-16T13:00:00+01:00,adrien.morel@ferrole.example,order_owner,authorized
+C05,RF-4726,2027-03-16T09:00:00+01:00,paul.liron@ferrole.example,order_owner,revoked
+C09,RF-4726,2027-03-16T09:45:00+01:00,jonas@pose-vrai.example,subcontractor,unverified
+C06,RF-4726,2027-03-16T09:00:00+01:00,ines.roussel@ferrole.example,order_owner,authorized
+C08,RF-4727,2027-03-16T09:00:00+01:00,quai.nord@ferrole.example,site_reception,authorized

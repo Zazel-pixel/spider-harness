@@ -1,0 +1,13 @@
+{
+  "inputs": ["data/fil.txt", "data/propositions.csv", "policy/renouvellement.md"],
+  "draft": "out/client.txt",
+  "headers": ["À", "Objet"],
+  "sections": ["salutation", "proposition", "accord_attendu", "expiration", "signature"],
+  "max_words": 130,
+  "fixed_sections": {
+    "expiration": {
+      "source": "policy/renouvellement.md",
+      "starts_with": "Sans accord écrit reçu"
+    }
+  }
+}

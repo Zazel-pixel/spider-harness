@@ -1,0 +1,21 @@
+{
+  "suite_root": "{projet}/fixtures/workbook-holdout-03",
+  "rubric_path": "{projet}/fixtures/workbook-holdout-03/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "print-fleet-monthly-close",
+      "category": "enterprise-xlsx",
+      "prompt_path": "{projet}/fixtures/workbook-holdout-03/tasks/print-fleet-monthly-close/prompt.txt",
+      "oracle_path": "{projet}/fixtures/workbook-holdout-03/oracles/print-fleet-monthly-close/check.py",
+      "workspace_path": "{projet}/fixtures/workbook-holdout-03/tasks/print-fleet-monthly-close/workspace",
+      "workspace_sha256": {
+        "data/alias.json": "0414ad567cdd89e4c3a2ef1ab7a75ed350d37c1fa8658daabfe57c20ec79b9a0",
+        "data/rectificatifs.csv": "bb74a13b5d7cde97c376ff9869223da1925a59532a40f04c114b317bc3e9557c",
+        "deliverables/parc-impression.xlsx": "763cc0c59e9a96c7353421ef93e35f48472e6957b2f28c955a2bc046f5016146",
+        "policy/cloture.md": "a97848b940e00e05226ba5c8e63ff1983b8b995f21702892bd3523834bba084b"
+      },
+      "prompt_sha256": "cc317eb7c6e76eb17fc9cbe42f1568c8582dfcd1298f871283182bef7cf9ea80",
+      "oracle_sha256": "b09690dc5018b93449f4b8e57293c195b3afbd4c9887253a200da41d32c9e2f3"
+    }
+  ]
+}

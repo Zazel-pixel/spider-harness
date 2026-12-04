@@ -1,0 +1,12 @@
+batch,rev,known,zone,qty,band,status
+B5,1,10:15,S,2,U,ready
+B1,2,11:01,N,9,S,ready
+B3,1,09:20,N,2,U,ready
+B6,2,11:00,N,4,U,void
+B2,1,09:10,N,4,U,ready
+B1,1,09:00,N,5,S,ready
+B7,1,10:30,N,3,S,ready
+B4,1,10:00,S,6,S,ready
+B2,1,09:10,N,4,U,ready
+B6,1,09:05,N,4,U,ready
+B3,1,09:20,N,3,U,ready

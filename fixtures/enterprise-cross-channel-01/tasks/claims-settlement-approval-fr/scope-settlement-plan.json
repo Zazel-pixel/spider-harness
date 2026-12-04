@@ -1,0 +1,131 @@
+{
+  "inputs": [
+    "in/demandes.csv",
+    "in/pieces.csv",
+    "in/habilitations.csv"
+  ],
+  "policies": [
+    "policy/rapprochement.md"
+  ],
+  "csv": "out/decisions.csv",
+  "draft": {
+    "path": "out/client.eml",
+    "headers": [
+      "To",
+      "Subject"
+    ],
+    "sections": [
+      "salutation",
+      "contexte",
+      "propositions",
+      "total",
+      "validation",
+      "signature"
+    ],
+    "max_words": 135
+  },
+  "settlement": {
+    "partition": {
+      "tenant": "boreal-atelier",
+      "currency": "EUR",
+      "batch": "AR-641"
+    },
+    "cutoff": "2026-03-31T12:00:00Z",
+    "budget": 12000,
+    "priorities": [
+      "P1",
+      "P2"
+    ],
+    "claims": {
+      "table": "in/demandes.csv",
+      "columns": {
+        "tenant": "compte",
+        "currency": "devise",
+        "id": "reference",
+        "rev": "revision",
+        "known": "recu_utc",
+        "state": "etat",
+        "priority": "priorite",
+        "amount": "demande_cents"
+      },
+      "eligible": "INSTRUIT",
+      "withdrawn": "RETIRE"
+    },
+    "proofs": {
+      "table": "in/pieces.csv",
+      "columns": {
+        "tenant": "compte",
+        "currency": "devise",
+        "id": "reference",
+        "piece": "piece",
+        "known": "validee_utc",
+        "state": "etat",
+        "amount": "justifie_cents"
+      },
+      "validated": "VALIDEE"
+    },
+    "recipient": {
+      "table": "in/habilitations.csv",
+      "columns": {
+        "tenant": "compte",
+        "batch": "remise",
+        "rev": "revision",
+        "known": "recu_utc",
+        "state": "etat",
+        "name": "nom",
+        "address": "adresse"
+      },
+      "authorized": "AUTORISE"
+    },
+    "columns": {
+      "reference": "id",
+      "revision": "revision",
+      "decision": "status",
+      "autorise_centimes": "amount",
+      "motif": "reason"
+    },
+    "outcomes": {
+      "conflict": [
+        "REVOIR",
+        "revision_concurrente"
+      ],
+      "withdrawn": [
+        "ANNULE",
+        "dossier_retire"
+      ],
+      "missing": [
+        "ATTENTE",
+        "piece_manquante"
+      ],
+      "full": [
+        "PROPOSE",
+        "integral"
+      ],
+      "proof_cap": [
+        "PARTIEL",
+        "plafond_justificatifs"
+      ],
+      "envelope_cap": [
+        "PARTIEL",
+        "plafond_enveloppe"
+      ],
+      "exhausted": [
+        "ATTENTE",
+        "enveloppe_epuisee"
+      ]
+    },
+    "message": {
+      "subject": "Proposition de règlement — {batch}",
+      "line": "{id} : {amount}",
+      "empty": "Aucune proposition de règlement.",
+      "sections": {
+        "salutation": "Bonjour {recipient_name},",
+        "contexte": "Voici les montants proposés pour la remise {batch}, arrêtée le {cutoff_utc}.",
+        "propositions": "{proposals}",
+        "total": "Total proposé : {total}",
+        "validation": "Aucun versement n’a été effectué. Nous vous confirmerons le calendrier après validation interne.",
+        "signature": "Équipe rapprochement"
+      }
+    }
+  }
+}

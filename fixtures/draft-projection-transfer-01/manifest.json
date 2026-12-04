@@ -1,0 +1,66 @@
+{
+  "suite_root": "{projet}/fixtures/draft-projection-transfer-01",
+  "tasks": [
+    {
+      "slug": "assistance-assurance-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/draft-projection-transfer-01/tasks/assistance-assurance-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/draft-projection-transfer-01/oracles/assistance-assurance-fr/check.py",
+      "workspace_path": "{projet}/fixtures/draft-projection-transfer-01/tasks/assistance-assurance-fr/workspace",
+      "workspace_sha256": {
+        "data/fil.txt": "c3bb726b76fb39c99fd0cc55458fe428096cdc6e001407348bb689f33e17b5ee",
+        "data/options.csv": "e574cc30d42427acd87708f4217db73933bbef1eecd9b6cbc5ffdbafa613bb5e",
+        "out/reponse.txt": "7c01fd81f947b736bb6d34c0a75a959905192bd43d005d0c6c4be9be07d1d855",
+        "policy/assistance.md": "a6702f2374aa214e29221d634d8c4234552ed7bad402ab2efd13900a45da5dc7"
+      },
+      "prompt_sha256": "7d34051325731f7ddd43596cef1f3669bf009bd20c93f69d07d9cf6344c670ef",
+      "oracle_sha256": "ad5f1b80bad45a95a01f6a9a8b9e88593bee23eebee61c75320dc87d9bef86b4",
+      "operator_assets_sha256": {
+        "public.py": "c0074d7f1e7fafefcc5dd4daf7919811e0956a83abd6f73bb19771d654873a4a",
+        "scope-template.json": "888858fd6a83f37bff7bbd5df5f81bffade45ba7501fb1686b085443aa835f0b",
+        "scope-projection.json": "688a39b6509d3a4bdeac103830b1cb5768fcbeec99a1795c57c9128f4db088f2"
+      },
+      "public_feedback": {
+        "mail_format": "body_format",
+        "recipient": "recipient",
+        "case_reference": "subject_reference",
+        "option": "schedule",
+        "amount": "amount",
+        "commitment": "commitment",
+        "reply_steps": "reply_steps",
+        "expiration": "schedule",
+        "signature": "sender_signature",
+        "disclosure": "confidentiality"
+      }
+    },
+    {
+      "slug": "releve-facture-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/draft-projection-transfer-01/tasks/releve-facture-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/draft-projection-transfer-01/oracles/releve-facture-fr/check.py",
+      "workspace_path": "{projet}/fixtures/draft-projection-transfer-01/tasks/releve-facture-fr/workspace",
+      "workspace_sha256": {
+        "dossier/fil.txt": "bd5e256e88b0b8446dc8f097241e48e042feb463ecf5b02af9ab0b9eaf3e1dea",
+        "dossier/regles.md": "2344672df50a42f6c85d5d4faed43adc3e7d7b55b81655b23ae74cf76e82e039",
+        "dossier/releve.csv": "0634831ad6360ee82c8a210a0a7f2540bc5751bd45d543d5dbd6a8d528fc59b6",
+        "out/reponse.txt": "4aa26a5f536b8df58da11407733ac8a8e966b341167d131ef015e63e43cc65b9"
+      },
+      "prompt_sha256": "25271e930b458b3fa0da25b0aa48bf814313dbefc620d6602881a9cce7a7b122",
+      "oracle_sha256": "33c5e0b90854d308c005870e2092f3e4e65e2e5faa100073eb4015e593d1e582",
+      "operator_assets_sha256": {
+        "public.py": "7debf785e82f77e3c1ad87304e29f17f56135a8f33ff3985d55feb8906bdf3aa",
+        "scope-template.json": "a36823edd7d095da01850291540c06664d97a216fa79f80fa4eb30aa94056a49",
+        "scope-projection.json": "8d269ec2ca45d71f4dc263c33e693916b22f3cf255a27ee82b1a4518064c4b69"
+      },
+      "public_feedback": {
+        "two_draft_headers": "body_format",
+        "draft_paragraphs": "body_format",
+        "draft_word_count": "body_format",
+        "active_statement": "amount",
+        "single_authorized_recipient": "recipient",
+        "subject_reference": "subject_reference",
+        "provisional_status": "commitment"
+      }
+    }
+  ]
+}

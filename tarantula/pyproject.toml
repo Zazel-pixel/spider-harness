@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spider-harness"
+version = "0.1.0"
+description = "Token-efficient agentic harness with AI-generated keyword graph, self-improving thematic memory, single-command MCP bridge, and two-tier compaction."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+spider = "spider_harness.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["spider_harness*"]

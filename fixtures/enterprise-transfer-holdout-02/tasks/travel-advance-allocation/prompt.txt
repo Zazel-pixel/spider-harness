@@ -1,0 +1,1 @@
+Prépare le registre des avances de mission visibles au 2035-02-14 inclus. Applique policy/avances.md aux demandes de data/demandes.csv et aux plafonds de data/enveloppes.json. Complète out/avances.csv en conservant ses colonnes et out/bilan.json selon la politique. Présente les montants en centimes entiers. Préserve les trois pièces et ne modifie que les deux livrables.

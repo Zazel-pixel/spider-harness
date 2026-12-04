@@ -1,0 +1,3 @@
+Prepare the fictional warehouse's dispatch allocation ledger as of 11:00 UTC. Use data/stock.csv, data/caps.json and policy/dispatch.md. Populate deliverables/dispatch.csv and deliverables/summary.json while preserving the original inputs. Do not book or dispatch any goods.
+
+Keep the CSV header and write one ready batch per row in allocation order. Use base-10 integers for quantities. The JSON must contain cutoff (the string "11:00"), total_granted (integer), conflicts (sorted distinct batch IDs), and zones. Include every configured zone under zones with integer granted and shortfall totals, even if it has no ready batches.

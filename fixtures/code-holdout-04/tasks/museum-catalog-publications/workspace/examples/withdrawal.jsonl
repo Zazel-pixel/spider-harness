@@ -1,0 +1,4 @@
+{"id":"ce-submit","op":"submit","code":"CE-012","revision":1,"metadata":{"title":"Blue Bowl","year":1910,"tags":["ceramics"]}}
+{"id":"ce-approve","op":"approve","code":"CE-012","revision":1}
+{"id":"ce-publish","op":"publish","code":"CE-012","revision":1}
+{"id":"ce-withdraw","op":"withdraw","code":"CE-012","revision":1}

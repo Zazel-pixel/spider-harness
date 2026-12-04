@@ -1,0 +1,3 @@
+2034-02-08 — L’atelier Brume signale une bâche de protection endommagée après un incident sans blessé. Un courriel d’accueil a parlé d’une intervention « acquise », mais l’équipe Assistance doit confirmer après réception des pièces.
+2034-02-09 — Référente habilitée AC-408 : Elise Corbin <suivi@atelier-brume.invalid>, seule autorisée à envoyer le bon d’accès signé et à recevoir le retour de l’Assistance.
+2034-02-10 — Le gardien <relais@regie-du-clos.invalid> demande à recevoir une copie. Son rôle est uniquement de faire circuler la demande. Trace interne BOX-317, hors communication cliente.

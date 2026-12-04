@@ -1,0 +1,1 @@
+Clôturez les prêts du réseau d’ateliers dans `deliverables/cloture_prets.xlsx`. Renseignez les dix lignes d’`Exceptions` et corrigez les formules ainsi que les valeurs stockées de `Synthese`. Appliquez `policy/cloture.md`, `data/cloture.json` et `data/affectations.csv`. Préservez les sources, les styles et les autres parties du classeur. Gardez le fichier au format XLSX.

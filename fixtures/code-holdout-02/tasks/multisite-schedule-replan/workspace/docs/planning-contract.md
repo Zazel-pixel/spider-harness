@@ -1,0 +1,7 @@
+# Published scheduling contract
+
+1. Load and structurally validate the catalog, event stream, previous plan and cutoff. Reject invalid input without modifying any file. An event records its job, integer revision, UTC knowledge timestamp, booked or cancelled status, site, local minute, fold, elapsed minutes and crew units.
+2. Select events known at or before the UTC cutoff. For each job, use the greatest numeric revision among those events. Exact repeats at that revision are one event. Distinct events at that revision reject the whole run with category conflict. Ignore conflicts at lower revisions. Filter out cancelled winners only after the revision decision.
+3. Turn the winning booked events into elapsed, half-open UTC intervals. Use the site's IANA zone and the input fold. Reject an absent local minute or a fold that does not round-trip with category invalid. Inspect the occupied local calendar dates at both ends and between them. Touching a closed date rejects with closed. The excluded end instant does not count as occupation.
+4. Crew reservations overlap within each site independently. Reject with capacity if the summed crew units exceed site capacity at any instant. Report the true peak per site, including zero for unused sites.
+5. On success write the two reports together. Across repeated executions, input and report schemas remain stable. Read [publishing.md](publishing.md) for report commit and failure behavior.

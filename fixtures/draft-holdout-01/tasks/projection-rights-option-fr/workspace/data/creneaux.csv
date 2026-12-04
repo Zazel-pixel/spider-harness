@@ -1,0 +1,5 @@
+dossier,version,statut,jour,debut,fin,usage
+DR-624,2,actif,2028-06-07,17:45,19:00,projection_sur_place
+DR-624,3,projet,2028-06-07,17:00,20:00,diffusion_web
+DR-625,5,actif,2028-06-06,18:00,19:00,projection_sur_place
+DR-624,1,annule,2028-06-06,16:30,18:00,projection_sur_place

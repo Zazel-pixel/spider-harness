@@ -1,0 +1,5 @@
+Repair the Python returns ledger. Customer-service teams replay return exports after warehouses correct quantities and dispositions. Superseded receipts can leave credits behind, and a failed replay can leave a partly applied batch.
+
+Implement the replay rules in docs/ledger_contract.md and keep the existing input schema in docs/schema.md. Handle stale and duplicate revisions, conflicts, changes to accepted returns, per-line purchased limits, and atomic replay. Keep the deterministic snapshot and error classes.
+
+Preserve the public ReturnLedger(order_lines), replay(records), snapshot(), and CLI interfaces. Use only the standard library. The CLI should run as python -m returns_ledger --orders ORDERS.csv --events RETURNS.jsonl. Run python -m unittest discover -s tests, and add tests if useful.

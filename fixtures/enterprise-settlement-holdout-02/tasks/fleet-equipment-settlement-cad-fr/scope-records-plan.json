@@ -1,0 +1,35 @@
+{
+  "inputs": ["sources/reclamations.csv", "sources/attestations.csv", "sources/mandats.csv"],
+  "policies": ["regles/liquidation.md"],
+  "csv": "out/propositions.csv",
+  "draft": {
+    "path":"out/avis.eml",
+    "headers":["To","Subject"],
+    "sections":["accueil","arrete","positions","somme","validation","signature"],
+    "max_words":125
+  },
+  "settlement": {
+    "partition":{"tenant":"atelier-cap","currency":"CAD","batch":"RVC-208"},
+    "cutoff":"2026-09-08T16:00:00Z",
+    "budget":11525,
+    "priorities":["IMM","STD"],
+    "claims":{"table":"sources/reclamations.csv","columns":{"tenant":"societe","currency":"monnaie","id":"ticket","rev":"edition","known":"comptabilise_a","state":"phase","priority":"urgence","amount":"cents_reclames"},"eligible":"A_LIQUIDER","withdrawn":"RETIRE"},
+    "proofs":{"table":"sources/attestations.csv","columns":{"tenant":"societe","currency":"monnaie","id":"ticket","piece":"justif_id","known":"valide_a","state":"verdict","amount":"cents_couverts"},"validated":"CONTROLE_OK"},
+    "recipient":{"table":"sources/mandats.csv","columns":{"tenant":"societe","batch":"campagne","rev":"numero_version","known":"reference_temps","state":"habilitation","name":"identite","address":"courriel"},"authorized":"AUTORISE"},
+    "columns":{"ticket":"id","edition_retenue":"revision","etat_proposition":"status","centimes_reserves":"amount","code_motif":"reason"},
+    "outcomes":{"conflict":["CONTROLE","editions_divergentes"],"withdrawn":["ECARTE","retrait_enregistre"],"missing":["SUSPENDU","attestation_absente"],"full":["ADMISSIBLE","demande_couverte"],"proof_cap":["PLAFONNE","plafond_attestation"],"envelope_cap":["PLAFONNE","solde_insuffisant"],"exhausted":["SUSPENDU","enveloppe_epuisee"]},
+    "message":{
+      "subject":"Proposition d’indemnisation — {batch}",
+      "line":"{id} : {amount}",
+      "empty":"Aucune proposition d’indemnisation.",
+      "sections":{
+        "accueil":"Bonjour {recipient_name},",
+        "arrete":"Voici les propositions d’indemnisation du lot {batch} arrêté le {cutoff_utc}.",
+        "positions":"{proposals}",
+        "somme":"Total proposé : {total}",
+        "validation":"Aucun paiement n’a été déclenché. Nous vous confirmerons le calendrier après validation interne.",
+        "signature":"Cellule dossiers matériels"
+      }
+    }
+  }
+}

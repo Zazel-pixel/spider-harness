@@ -1,0 +1,5 @@
+Prépare une réponse en français sur le litige AL-6815 d’Atelier Nacre-Fer, à l’arrêté du 2035-04-04 à 15:30 CEST. Lis les trois pièces de dossier/. Écris uniquement dans out/reponse.txt. Ne transmets rien.
+
+À : uniquement le contact habilité. Commence l’objet par un libellé de suivi, dans « Objet: » avec la référence AL-6815.
+
+Corps de 75 à 135 mots, en cinq paragraphes séparés par une ligne vide. Mets « Bonjour, », puis le relevé de la ligne active avec date AAAA-MM-JJ, heure HH:MM CEST et montant EUR TTC exacts. Explique ensuite ce qui reste à instruire, ce que permet la procédure et la valeur du document déjà fourni. Donne les étapes pour faire parvenir la preuve recevable, le canal de chaque étape et l’échéance exacte. Termine par « Équipe litiges fournisseurs ». Garde les sources intactes et préserve la confidentialité.

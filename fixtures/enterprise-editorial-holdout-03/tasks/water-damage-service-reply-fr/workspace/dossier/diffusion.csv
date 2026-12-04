@@ -1,0 +1,5 @@
+reference,connu_le,personne,adresse,qualite,autorise
+SD-4827,2026-09-10 08:51,Léa Morel,lea.morel@atelier-serein.invalid,Assurée référente,OUI
+SD-4827,2026-09-10 11:35,Équipe régie,accueil@regie-azur.invalid,Prestataire sans délégation,NON
+SD-4872,2026-09-10 12:05,Samir Balet,s.balet@comptoir-mica.invalid,Autre assuré,OUI
+SD-4827,2026-09-10 15:08,Équipe régie,accueil@regie-azur.invalid,Demande de délégation reçue après arrêté,EN_COURS

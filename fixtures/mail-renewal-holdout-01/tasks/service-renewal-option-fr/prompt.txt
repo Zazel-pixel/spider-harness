@@ -1,0 +1,3 @@
+Rédige un bref courriel professionnel de réponse pour le dossier RN-482 dans `out/client.txt`, en français. Utilise `data/fil.txt`, `data/propositions.csv` et `policy/renouvellement.md`. Présente seulement la proposition active, avec son prix, sa période, son périmètre et la réponse attendue. Reprends mot pour mot la clause d’expiration de la politique. Garde les éléments internes hors du message et les trois sources intactes. Aucun envoi ni changement de contrat.
+
+Commence par `À:` avec une seule adresse, puis `Objet:` avec la référence RN-482 et une ligne vide. Dates au format AAAA-MM-JJ. Le corps, signature comprise, fait au plus 130 mots.

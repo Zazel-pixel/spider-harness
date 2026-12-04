@@ -1,0 +1,20 @@
+{
+  "suite_root": "{projet}/fixtures/workbook-holdout-02",
+  "tasks": [
+    {
+      "slug": "loan-closeout-workbook",
+      "category": "enterprise-xlsx",
+      "prompt_path": "{projet}/fixtures/workbook-holdout-02/tasks/loan-closeout-workbook/prompt.txt",
+      "oracle_path": "{projet}/fixtures/workbook-holdout-02/oracles/loan-closeout-workbook/check.py",
+      "workspace_path": "{projet}/fixtures/workbook-holdout-02/tasks/loan-closeout-workbook/workspace",
+      "prompt_sha256": "84223ae89e016e368e335eaba839e7bbc3ab9ad58fe594545dca25597338746d",
+      "oracle_sha256": "11db9377da9561fed3abbfdabc54a14d08f7912ed233b612da095fc537f284fb",
+      "workspace_sha256": {
+        "data/affectations.csv": "6ad06a9c0348a8b9e00890586a4d20c72990786deaf1b98c7630a7c5fe3b8ef7",
+        "data/cloture.json": "f466775579d36b6df0667f8b28a25d4fbfd94c85fc0d11c2541344ddeaa00194",
+        "deliverables/cloture_prets.xlsx": "7a27babd7613ee696a5b9bf96d89700dc5eec65f09d4196f7f231ab7689695a0",
+        "policy/cloture.md": "42ae27d71aa17558afa2c6984f23603de1264d507043beb0de4ffa2ef57ebbed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "suite_root": "{projet}/fixtures/records-holdout-01",
+  "rubric_path": "{projet}/fixtures/records-holdout-01/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "settlement-cutoff-reconciliation",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/records-holdout-01/tasks/settlement-cutoff-reconciliation/prompt.txt",
+      "oracle_path": "{projet}/fixtures/records-holdout-01/oracles/settlement-cutoff-reconciliation/check.py",
+      "workspace_path": "{projet}/fixtures/records-holdout-01/tasks/settlement-cutoff-reconciliation/workspace",
+      "workspace_sha256": {
+        "data/events.csv": "991687e36595a33c6f7661db5f24211ba0792d3aad4051acc42cf45e5b667e27",
+        "data/fees.json": "18b669a127958406d67b8f299d266f3630f69e170f00faae7a1fd6f78e07cce2",
+        "data/payouts.csv": "40cc6ba58c4ad41a7eeae8a588423180cbf870d50e260d44190f8fb7adce8967",
+        "deliverables/settlement.csv": "a357707e858b8fcd5e227bc87608be3fc5b53ec8b48cf5d8a0be5d6b2fd6123b",
+        "deliverables/summary.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "policy/settlement.md": "ff14d4167f5efcc3c7cec2a2eef9b011832ee5039a2adc57606d46e2ea33237f"
+      },
+      "prompt_sha256": "407c405a867c257e7df7761e17059f76c4b579cdc1dd621f4e520eace7b43761",
+      "oracle_sha256": "31ddec203e428d9b19729a4404b76cbb83b2e864cbbf58db1ad3d26b606c4831"
+    }
+  ]
+}

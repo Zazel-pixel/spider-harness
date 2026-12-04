@@ -1,0 +1,3 @@
+Rédige en français une réponse pour le dossier PL-732 dans out/reservation.txt. Croise data/fil.txt, data/creneaux.csv et policy/prets.md. Présente uniquement le créneau utilisable, le matériel et le lieu, les étapes avant la confirmation du prêt et la suite sans réponse. Reprends mot pour mot la clause d’expiration de la politique. Garde les pièces intactes. Le brouillon reste local.
+
+Commence par « À: » avec une seule adresse, puis « Objet: » avec la référence PL-732 et une ligne vide. Dates AAAA-MM-JJ et heures HH:MM CEST. Au plus 120 mots dans le corps, signature comprise.

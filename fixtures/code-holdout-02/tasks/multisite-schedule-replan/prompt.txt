@@ -1,0 +1,3 @@
+Finish the multisite replan CLI in field_schedule. Keep the existing command and report formats. Start with README.md and docs/planning-contract.md. Use the site calendar and the job stream, taking the greatest revision known at or before the cutoff before considering status. Conflicting greatest revisions must reject the run.
+
+Interpret local times using each site's timezone and the provided fold. Reject nonexistent times and invalid folds. Reserve elapsed UTC intervals, enforce local closure dates and concurrent crew capacity, and retain deterministic reports. Failed runs must preserve both previous deliverables even if their destinations prevent publication. Protect the inputs, tests, examples, documentation and schemas. Work offline.

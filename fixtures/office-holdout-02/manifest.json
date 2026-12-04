@@ -1,0 +1,37 @@
+{
+  "suite_root": "{projet}/fixtures/office-holdout-02",
+  "rubric_path": "{projet}/fixtures/office-holdout-02/RUBRIC.md",
+  "tasks": [
+    {
+      "slug": "archives-digitization-review",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/office-holdout-02/tasks/archives-digitization-review/prompt.txt",
+      "oracle_path": "{projet}/fixtures/office-holdout-02/oracles/archives-digitization-review/check.py",
+      "workspace_path": "{projet}/fixtures/office-holdout-02/tasks/archives-digitization-review/workspace",
+      "workspace_sha256": {
+        "data/captures.csv": "b0783aa8824d38caee00683f50e3af08be031ce6c7f326e76388eb47cbe38f3f",
+        "data/catalog.json": "1dabe242bc1ef9a905a5832cc4d91b71d820089d4911ada5394553db8980be72",
+        "deliverables/summary.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "deliverables/triage.csv": "4ebbd2f3f0fdac61cd54e075d5b0d14897f9a7a4417c9d5e65e1a27863b63776",
+        "policy/digitization.md": "7ac2a94216c74e06a40c221702e7228724c55974da67546b990dcab082147dcb"
+      },
+      "prompt_sha256": "aede186230c64baca43d02fd7d8003a06a673b7e225d5c2bb97e8671cc9b83fb",
+      "oracle_sha256": "a7f6ba565d302af8450f86f1bd20826fe0a1dfdb758f1fb234dc1eff584218cb"
+    },
+    {
+      "slug": "training-attestation-correction-fr",
+      "category": "enterprise",
+      "prompt_path": "{projet}/fixtures/office-holdout-02/tasks/training-attestation-correction-fr/prompt.txt",
+      "oracle_path": "{projet}/fixtures/office-holdout-02/oracles/training-attestation-correction-fr/check.py",
+      "workspace_path": "{projet}/fixtures/office-holdout-02/tasks/training-attestation-correction-fr/workspace",
+      "workspace_sha256": {
+        "data/dossiers.csv": "6cf782943603e82c5973856a6ca624dcea679a66fc5f784bef0ea67dd2e55354",
+        "data/fil.txt": "b7018d5f3f66d6e7edc66a9d54470c832beffaff4e327c4aa9831febddf9557e",
+        "deliverables/client.txt": "303baab3c394e4d38b7c6be4817eced9ab5a5ecf2fa050dcdc48332169f8b77e",
+        "policy/attestation.md": "fac699c3cd4991d40c0f57c9743b4649d08f3e14db190311a1824ab3fb80508a"
+      },
+      "prompt_sha256": "7a93da9046477c507ce6008c2c5e5e6a5fcd9559085cc6b4193eceecb8f31325",
+      "oracle_sha256": "6409e0353965bcd59424dc6b967859108fabe8f501f3105a906f9aaad97acb8a"
+    }
+  ]
+}
